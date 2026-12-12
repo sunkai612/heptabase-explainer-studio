@@ -94,6 +94,11 @@ expected, not a second way.
    episode is a concrete thing you can see, not a metaphor. The same holds for the author's terms and own words: use
    the author's wording only after the viewer has seen, in this episode, the thing it refers to happen. Never let a
    sentence from the book stand in for acting the thing out.
+   Another exception: when a mechanism or system episode's causal story needs two or more names of parts the viewer
+   does not know, a short pretraining beat before the story shows each part, names it and says what it does in one
+   sentence, so the story does not have to teach names while the viewer follows its causes. It is the one place where
+   names are not filled in one at a time as they are needed. Ideas, metaphors and people's names still come after
+   understanding. Research: the pretraining principle (Mayer 2021), not yet tested on explainer videos.
 9. **Rebuild, do not relay: show how we know.** Do not be a second-hand commentator. Every episode does at least one
    passage of the subject's core work step by step on screen. In mathematics it is a derivation (the goal is to make
    the result look almost inevitable, which Grant calls an unsolved expository problem). In biology and medicine it is
