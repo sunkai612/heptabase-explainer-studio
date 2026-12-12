@@ -48,5 +48,12 @@ What each question type is, what the viewer can do afterwards and its must-haves
 - **Perspectives:** his way heads toward one inevitable answer; perspectives must not give the viewer a verdict.
 - **Narrative:** he rebuilds ideas; a narrative needs people and turning points to carry the main line.
 
+**Could be tried** (his way can meet the question type's must-haves, but there is no playbook yet; an episode of it
+uses a draft playbook):
+
+- **Diagnosis:** when the candidate causes are told apart by reasoning about what each would produce, with nothing to
+  run (a car that will not start, read from its signs), he can build each candidate's prediction on the board and let
+  the signs cross them out.
+
 Every playbook shares his script craft ([craft.md](craft.md): 38 techniques, the principles Grant has stated, the
 writing procedure, the self-check) and his style ([style.md](style.md): the blackboard).

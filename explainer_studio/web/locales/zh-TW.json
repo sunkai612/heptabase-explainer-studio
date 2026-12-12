@@ -184,6 +184,7 @@
   "questionType.conceptual-change": "觀念",
   "questionType.argument": "論點",
   "questionType.perspectives": "立場",
+  "questionType.diagnosis": "診斷",
   "video.whiteboard.save": "存到 Heptabase",
   "video.whiteboard.saving": "正在存到 Heptabase…",
   "video.whiteboard.saveFailed": "沒有存成：{reason}。白板仍只在這台電腦上。",

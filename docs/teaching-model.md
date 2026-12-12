@@ -63,7 +63,7 @@ Paths under `references/` are inside `explainer_studio/guide/`.
 |---|---|---|
 | **Audience** | Who the series is for: what they know and picture, the terms new to them, their misconceptions, how much they can take in per episode, and what they want | The plan (`plan.yaml`); how to find it out: [teaching/audience.md](../explainer_studio/guide/references/teaching/audience.md) |
 | **Plan** | How many episodes, the one main question each answers and its question type, their order, who presents each | `plan.yaml`; the method: [teaching/plan.md](../explainer_studio/guide/references/teaching/plan.md) |
-| **Question type** | What the viewer can do after an episode, and the must-haves that get them there; nine in all | [teaching/question-types.md](../explainer_studio/guide/references/teaching/question-types.md) |
+| **Question type** | What the viewer can do after an episode, and the must-haves that get them there; ten in all | [teaching/question-types.md](../explainer_studio/guide/references/teaching/question-types.md) |
 | **Presenter** | A way of making people understand that holds for every question type they teach: what the viewer does, what the picture is, the role of real examples, when things get their names; their script craft and visual style | `references/presenters/<presenter>/` |
 | **Playbook** | How one presenter answers one question type: the skeleton from opening to close, how it meets the must-haves, the short version, the quality bar, the self-check | `references/presenters/<presenter>/question-types/<type>.md` |
 | **Shared rules** | The principles every presenter follows, and what the tools enforce for every viewer | [teaching/rules.md](../explainer_studio/guide/references/teaching/rules.md), `visual.md` |
@@ -112,9 +112,9 @@ A piece of teaching advice belongs to one layer. Four tests place it:
 
 ## Choosing a presenter
 
-For each episode, the candidates are the presenters with a playbook for its question type. Perspectives, narrative and
-proof have one each (Sophie, Clio and Theo). For the other question types, the shape of the answer decides, through
-four questions asked in order (each only for some question types, as
+For each episode, the candidates are the presenters with a playbook for its question type, and those who could try it.
+Perspectives, narrative and proof have one each (Sophie, Clio and Theo). For the other question types, the shape of the
+answer decides, through four questions asked in order (each only for some question types, as
 [the presenters reference](../explainer_studio/guide/references/presenters/README.md#the-same-question-type-several-presenters-playbooks)
 says):
 
@@ -122,7 +122,7 @@ says):
    where a line is drawn by value judgment)? Sophie.
 2. Does the answer depend on the particular people, timing and chance of one time? Clio.
 3. Does the answer grow out of several actors, each with their own aims, affecting each other? Fabian.
-4. Does the behaviour only show when it runs, with no easy formula? Mason. Otherwise, Theo.
+4. Does the behaviour, or the fault, only show when it runs, with no easy formula? Mason. Otherwise, Theo.
 
 Procedure and concept have their own questions instead of some or all of these (for procedure, whether its most common
 mistake is thinking wrong or only shows when run), and conceptual change asks another first question; the table in the
@@ -158,11 +158,13 @@ Their playbooks, by question type, each named by its title:
 | Conceptual change | How an idea changed | | Run the old method until it breaks | How an intuition was overruled | Same question, two tables |
 | Argument | Test an argument | Test an argument | Test an argument | Try a claim | Walk the same road twice |
 | Perspectives | | | | A seminar | |
+| Diagnosis | | | Narrow down the cause | | |
 
 Each empty cell is a question type whose must-haves conflict with that presenter's way, listed as "not a fit" in their
-`presenter.md`. For example, a mechanism's answer must still hold with names, years and chance removed, and Clio's
-answers depend on exactly those. Each "not a fit" is a design judgment from the way and the must-haves, not a tested
-result. Each presenter's full description and models are in the
+`presenter.md`, or one their way could carry with no playbook yet, listed as "could be tried" (Theo's diagnosis). For
+example, a mechanism's answer must still hold with names, years and chance removed, and Clio's answers depend on exactly
+those. Each "not a fit" is a design judgment from the way and the must-haves, not a tested result. Each presenter's
+full description and models are in the
 [presenters reference](../explainer_studio/guide/references/presenters/README.md#each-presenter-side-by-side), and the
 reasons for each playbook and each "not a fit" in their own `presenter.md`.
 
@@ -171,10 +173,9 @@ reasons for each playbook and each "not a fit" in their own `presenter.md`.
 When an episode's presenter has no playbook for its question type, the agent writes a draft playbook in the episode's
 design notes before the script: the items a playbook covers, in that presenter's way, meeting the question type's
 must-haves. This happens when the shape of the answer fits only a presenter without a playbook for that question type,
-or when the presenter whose way comes closest has none. The plan page marks such an episode: it may be rougher, and
-its feedback matters most. Today each of a presenter's nine question types either has a playbook or is not a fit, so
-a draft playbook arises only in the second case. Draft playbooks are also how a new playbook or presenter is tried
-before it ships.
+or when the presenter whose way comes closest has none. The plan page marks such an episode: it may be rougher, and its
+feedback matters most. Today the first case arises only for a question type a presenter could try (Theo's diagnosis).
+Draft playbooks are also how a new playbook or presenter is tried before it ships.
 
 ## How the model changes
 

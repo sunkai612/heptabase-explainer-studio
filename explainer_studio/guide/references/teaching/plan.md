@@ -55,7 +55,7 @@ for planning. They are not what the user needs to read first.
 
 **Fields for you.** Planning, writing the script and checking it afterwards rely on them, so fill them in too.
 
-6. **`question_type`:** which of the nine types the main question is ([teaching/question-types.md](question-types.md)).
+6. **`question_type`:** which of the ten types the main question is ([teaching/question-types.md](question-types.md)).
    Decide it by the `takeaway`, not by how the question is worded: the type is the one whose outcome ("afterwards the
    viewer can") the takeaway is. "Why" and "how" begin most questions and decide nothing.
    When a concept episode should teach the viewer to apply a tool to new situations, also write `concept_goal: use`
@@ -132,8 +132,8 @@ close. The script is written to this length. A script much shorter than it usual
    concept question ([question-types.md](question-types.md#the-neighbours-most-easily-confused)), with its own load.
 3. **Estimate the load:** how much is new to this viewer in each question on the way: unfamiliar terms, people, places
    and years to remember, how many links a causal chain or a proof has (write out each step's links; there are often
-   more than they look), and how many pieces of evidence or rebuttals a claim needs (each one is a line the viewer has
-   to follow, even one said in a single sentence).
+   more than they look), how many pieces of evidence or rebuttals a claim needs (each one is a line the viewer has
+   to follow, even one said in a single sentence), and how many candidate causes a diagnosis lays out.
 4. **Cut into episodes:** one main question per episode, with a load within the viewer's capacity.
    - **Too heavy:** take its heaviest prerequisite question out and give it an episode first. Split by prerequisites;
      never cut one question in half.

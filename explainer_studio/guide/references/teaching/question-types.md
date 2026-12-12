@@ -1,6 +1,6 @@
 # Question types
 
-Contents: [The two conditions](#the-two-conditions-a-question-type-meets) · [The nine](#the-nine) ·
+Contents: [The two conditions](#the-two-conditions-a-question-type-meets) · [The ten](#the-ten) ·
 [Concept, the other goal: use](#concept-the-other-goal-use) ·
 [The neighbours most easily confused](#the-neighbours-most-easily-confused) ·
 [A source with several question types](#a-source-with-several-question-types)
@@ -14,12 +14,12 @@ same question type can have completely different skeletons, but all of them meet
 ## The two conditions a question type meets
 
 1. It can be said in one sentence, without naming a subject or a kind of source.
-2. What it lets the viewer do afterwards differs from all the other eight.
+2. What it lets the viewer do afterwards differs from every other type.
 
 So "explain a paper" is not a question type: a paper is a kind of source. One paper may be answering "why should we
 believe this claim?", or "how does this new method work?".
 
-## The nine
+## The ten
 
 <!-- generated:question-types begin: edit the source, then run scripts/release.py -->
 | Question type | `question_type` | The question | Afterwards the viewer can | Must-haves |
@@ -33,6 +33,7 @@ believe this claim?", or "how does this new method work?".
 | Conceptual change | `conceptual-change` | How did people come to think this way, and where did the old idea fall short? | Say why the old idea was reasonable, where it broke down, and what the new idea gains and costs. | The old idea is presented as reasonable; where it breaks down is concrete; the cost of the new idea is stated too. |
 | Argument | `argument` | Why should we believe this claim? | State the claim, the strongest evidence and the strongest objection, and judge its credibility themselves. | The claim says clearly what it does and does not assert; each piece of evidence says what it supports; the strongest objection is presented; what is still unknown is said. |
 | Perspectives | `perspectives` | On an open question, what are the views, and what does each rest on? | State the strongest version of each position and its cost, and know where they stand and why. | Each position in its strongest version; the same case tests all of them; no verdict for the viewer (a presenter who holds a position says so). |
+| Diagnosis | `diagnosis` | Something goes wrong: what is causing it, and how do we find out? | Given a new symptom, list the causes that could produce it and choose the test that best splits them, until one remains. | One concrete symptom comes first; the candidate causes are laid out before any test; each test says which candidates it rules out, and the next test is chosen to split those left; one misleading symptom points at a wrong cause, and a test shows why; the cause found is confirmed by removing it. |
 <!-- generated:question-types end -->
 
 The must-haves are also a checklist. The script audience review and your self-check both use this column to see
@@ -42,6 +43,9 @@ use the table in the next section instead.
 Conceptual change here is the history of an idea: how people came to think this way. It is not the learning-science
 term of the same name (Posner et al. 1982), which means a learner's own change of mind; changing the viewer's own
 wrong idea is principle 2 of [teaching/rules.md](rules.md#principles-every-presenter-follows), in every question type.
+
+Diagnosis is the kind of problem Jonassen (2000) calls troubleshooting: the viewer leaves able to find a cause, not
+only to follow how one works.
 
 ## Concept, the other goal: use
 
@@ -102,6 +106,11 @@ whose "afterwards the viewer can" it is.
 - **Mechanism vs system:** if the answer is a causal chain, it is mechanism; if it is a picture of parts working
   together, it is system. When the viewer should take away what each part is responsible for and who breaks when one is
   removed, it is system, even if the explanation passes through causal chains.
+- **Mechanism vs diagnosis:** a mechanism goes forward from a cause to what it produces; a diagnosis goes back from a
+  symptom to which of several causes is at work. If the viewer takes away how it works, it is mechanism, even when a
+  mismatch is traced back to its cause on the way; if they take away how to find the cause next time, it is diagnosis.
+- **Procedure vs diagnosis:** if the steps are the same whatever happens (a fixed checklist for finding faults), it is
+  procedure; if each next test is chosen by what the last one ruled out, it is diagnosis.
 - **Mechanism vs proof:** if the question is "why does it happen", it is mechanism; if it is "why must it hold", it is
   proof.
 - **Concept vs procedure:** if the goal is to recognize it (or to look at a new situation with a tool; see use, above),
@@ -139,5 +148,5 @@ whose "afterwards the viewer can" it is.
 - The same source with a different viewer may have a different main question. Someone who wants to understand the
   biology asks a mechanism question; someone who wants to judge whether the author's hypothesis stands asks an argument
   question. Look at what the viewer wants to be able to do.
-- A question that seems to fit none of the nine: use the closest type and record it with
+- A question that seems to fit none of the ten: use the closest type and record it with
   `explainer-studio gap add --kind other`.

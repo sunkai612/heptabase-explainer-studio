@@ -53,6 +53,8 @@ What each question type is, what the viewer can do afterwards and its must-haves
   reasonable and say which era it belongs to and whom it came from, which needs real people and eras.
 - **Proof:** a small world can only make a result look plausible, not prove that it must hold.
 - **Procedure:** what the viewer does in a small world is judge, not carry something out once in a new real situation.
+- **Diagnosis:** he writes the rules of his small world, so its causes are known by construction; a diagnosis needs a
+  real fault whose cause is hidden among candidates and found by tests.
 
 Every playbook shares his script craft ([craft.md](craft.md): the small world, one step of running the rules, the
 viewer taking a seat, objections and where the model fails, language) and his style ([style.md](style.md): the small

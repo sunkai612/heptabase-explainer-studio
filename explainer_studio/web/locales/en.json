@@ -184,6 +184,7 @@
   "questionType.conceptual-change": "Conceptual change",
   "questionType.argument": "Argument",
   "questionType.perspectives": "Perspectives",
+  "questionType.diagnosis": "Diagnosis",
   "video.whiteboard.save": "Save to Heptabase",
   "video.whiteboard.saving": "Saving to Heptabase…",
   "video.whiteboard.saveFailed": "Not saved: {reason}. The whiteboard is still only on this computer.",

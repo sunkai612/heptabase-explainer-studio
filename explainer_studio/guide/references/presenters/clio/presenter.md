@@ -65,6 +65,8 @@ What each question type is, what the viewer can do afterwards and its must-haves
   Clio tells the narrative first.
 - **Proof:** that one time happened; it cannot say why something must hold.
 - **Procedure:** the viewer is not meant to do something on their own in a new situation afterwards.
+- **Diagnosis:** that one time cannot be run again to test a candidate, and the viewer is not meant to find the cause
+  of a new fault afterwards. When historians dispute the causes of one event, it is argument.
 
 Every playbook shares her script craft ([craft.md](craft.md): one big-picture map, the beat of a crossroads, zooming in
 and out, honesty, names and years) and her style ([style.md](style.md): the map table).

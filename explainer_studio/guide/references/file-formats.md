@@ -56,7 +56,7 @@ episodes:
   - id: ep01
     title: Why can vectors be added?
     question: How do two arrows added together stand for two moves in a row?
-    question_type: mechanism       # one of the nine (teaching/question-types.md)
+    question_type: mechanism       # one of the ten (teaching/question-types.md)
     # concept_goal: use            # only for question_type: concept, when the viewer should apply a tool
     presenter_name: theo
     estimated_duration_seconds: 300
