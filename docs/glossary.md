@@ -112,10 +112,10 @@ review are all judged against it. It is a description, not a person; the people 
 should take away. Episodes are ordered so each builds on what the earlier ones taught, and their ids follow that
 order (`ep01`, `ep02` …). An episode has a script once written and a video once delivered (`episodes/<episode>/`).
 
-**question type**: The kind of question an episode answers, one of ten: mechanism, proof, concept, system, procedure,
-narrative, conceptual change, argument, perspectives and diagnosis. It decides what the episode must contain and what
-the viewer can do afterwards. Conceptual change here is the history of an idea, not the learning-science term for a
-learner's own change of mind (Posner et al. 1982).
+**question type**: The kind of question an episode answers, one of eleven: mechanism, proof, concept, system, procedure,
+narrative, conceptual change, argument, perspectives, diagnosis and decision. It decides what the episode must contain
+and what the viewer can do afterwards. Conceptual change here is the history of an idea, not the learning-science term
+for a learner's own change of mind (Posner et al. 1982).
 
 **presenter**: A way of explaining, written as a teacher with a character (Theo, Clio …): a craft, a style and its
 playbooks. Each episode has one; it is not the voice.

@@ -271,7 +271,7 @@ it: `explainer-studio gap add --kind <presenter|subject|visual|tool|other> [--ep
 |---|---|
 | `references/teaching/rules.md` | every step: the shared rules, audience review fixing rules, common failures |
 | `references/teaching/audience.md` | steps 1–2: probes, capacity, the audience description |
-| `references/teaching/question-types.md` | steps 2–5: the ten question types and their must-haves |
+| `references/teaching/question-types.md` | steps 2–5: the eleven question types and their must-haves |
 | `references/teaching/plan.md` | step 3: planning episodes |
 | `references/teaching/visual.md` | step 5: visual principles, layouts, emphasis |
 | `references/teaching/feedback-analysis.md` | step 6: analysing comments |

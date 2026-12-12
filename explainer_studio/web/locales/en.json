@@ -185,6 +185,7 @@
   "questionType.argument": "Argument",
   "questionType.perspectives": "Perspectives",
   "questionType.diagnosis": "Diagnosis",
+  "questionType.decision": "Decision",
   "video.whiteboard.save": "Save to Heptabase",
   "video.whiteboard.saving": "Saving to Heptabase…",
   "video.whiteboard.saveFailed": "Not saved: {reason}. The whiteboard is still only on this computer.",

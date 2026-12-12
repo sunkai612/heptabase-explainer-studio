@@ -1,4 +1,4 @@
-"""The ten question types an episode can answer.
+"""The eleven question types an episode can answer.
 
 This is the source of truth: `plan validate` checks `question_type` against it, the script audience review prompt
 uses each type's outcome and must-haves, and the guide's `references/teaching/question-types.md` table is generated
@@ -77,6 +77,13 @@ QUESTION_TYPE_BY_NAME_MAP: dict[str, QuestionType] = {
             "One concrete symptom comes first; the candidate causes are laid out before any test; each test says "
             "which candidates it rules out, and the next test is chosen to split those left; one misleading symptom "
             "points at a wrong cause, and a test shows why; the cause found is confirmed by removing it."),
+        QuestionType(
+            "decision", "Decision", "Which option should we choose, and when would the choice change?",
+            "Given their own conditions, choose among the options, name the criterion that decides, and say what "
+            "change in the conditions would flip the choice.",
+            "The options and the conditions are stated first; every option is compared on the same criteria, with "
+            "what each costs; the criterion that decides is named, and the choice for the stated conditions is "
+            "given; at least one change in the conditions flips the choice, and the episode shows where."),
     ]
 }
 

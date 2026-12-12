@@ -63,7 +63,7 @@ Paths under `references/` are inside `explainer_studio/guide/`.
 |---|---|---|
 | **Audience** | Who the series is for: what they know and picture, the terms new to them, their misconceptions, how much they can take in per episode, and what they want | The plan (`plan.yaml`); how to find it out: [teaching/audience.md](../explainer_studio/guide/references/teaching/audience.md) |
 | **Plan** | How many episodes, the one main question each answers and its question type, their order, who presents each | `plan.yaml`; the method: [teaching/plan.md](../explainer_studio/guide/references/teaching/plan.md) |
-| **Question type** | What the viewer can do after an episode, and the must-haves that get them there; ten in all | [teaching/question-types.md](../explainer_studio/guide/references/teaching/question-types.md) |
+| **Question type** | What the viewer can do after an episode, and the must-haves that get them there; eleven in all | [teaching/question-types.md](../explainer_studio/guide/references/teaching/question-types.md) |
 | **Presenter** | A way of making people understand that holds for every question type they teach: what the viewer does, what the picture is, the role of real examples, when things get their names; their script craft and visual style | `references/presenters/<presenter>/` |
 | **Playbook** | How one presenter answers one question type: the skeleton from opening to close, how it meets the must-haves, the short version, the quality bar, the self-check | `references/presenters/<presenter>/question-types/<type>.md` |
 | **Shared rules** | The principles every presenter follows, and what the tools enforce for every viewer | [teaching/rules.md](../explainer_studio/guide/references/teaching/rules.md), `visual.md` |
@@ -159,12 +159,13 @@ Their playbooks, by question type, each named by its title:
 | Argument | Test an argument | Test an argument | Test an argument | Try a claim | Walk the same road twice |
 | Perspectives | | | | A seminar | |
 | Diagnosis | | | Narrow down the cause | | |
+| Decision | Find where the choice flips | | | | |
 
 Each empty cell is a question type whose must-haves conflict with that presenter's way, listed as "not a fit" in their
-`presenter.md`, or one their way could carry with no playbook yet, listed as "could be tried" (Theo's diagnosis). For
-example, a mechanism's answer must still hold with names, years and chance removed, and Clio's answers depend on exactly
-those. Each "not a fit" is a design judgment from the way and the must-haves, not a tested result. Each presenter's
-full description and models are in the
+`presenter.md`, or one their way could carry with no playbook yet, listed as "could be tried" (Theo's diagnosis;
+Fabian's and Mason's decision). For example, a mechanism's answer must still hold with names, years and chance removed,
+and Clio's answers depend on exactly those. Each "not a fit" is a design judgment from the way and the must-haves, not a
+tested result. Each presenter's full description and models are in the
 [presenters reference](../explainer_studio/guide/references/presenters/README.md#each-presenter-side-by-side), and the
 reasons for each playbook and each "not a fit" in their own `presenter.md`.
 
@@ -174,8 +175,8 @@ When an episode's presenter has no playbook for its question type, the agent wri
 design notes before the script: the items a playbook covers, in that presenter's way, meeting the question type's
 must-haves. This happens when the shape of the answer fits only a presenter without a playbook for that question type,
 or when the presenter whose way comes closest has none. The plan page marks such an episode: it may be rougher, and its
-feedback matters most. Today the first case arises only for a question type a presenter could try (Theo's diagnosis).
-Draft playbooks are also how a new playbook or presenter is tried before it ships.
+feedback matters most. Today the first case arises only for a question type a presenter could try (Theo's diagnosis;
+Fabian's and Mason's decision). Draft playbooks are also how a new playbook or presenter is tried before it ships.
 
 ## How the model changes
 

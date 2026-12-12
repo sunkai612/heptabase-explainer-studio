@@ -56,6 +56,13 @@ What each question type is, what the viewer can do afterwards and its must-haves
 - **Diagnosis:** he writes the rules of his small world, so its causes are known by construction; a diagnosis needs a
   real fault whose cause is hidden among candidates and found by tests.
 
+**Could be tried** (his way can meet the question type's must-haves, but there is no playbook yet; an episode of it
+uses a draft playbook):
+
+- **Decision:** when what each option brings depends on how other actors respond (cutting prices when a rival may
+  follow), the viewer takes the deciding seat and the world runs each option; changing one condition and playing a new
+  round shows where the choice flips.
+
 Every playbook shares his script craft ([craft.md](craft.md): the small world, one step of running the rules, the
 viewer taking a seat, objections and where the model fails, language) and his style ([style.md](style.md): the small
 world).

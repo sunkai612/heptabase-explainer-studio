@@ -65,6 +65,9 @@ What each question type is, what the viewer can do afterwards and its must-haves
   that one time, and where it could have gone otherwise.
 - **Diagnosis:** her evidence is the viewer's judgment of what is right; a diagnosis has one cause, found by tests whose
   results do not depend on anyone's judgment.
+- **Decision:** her principles say what is right; a decision weighs what each option will bring under conditions the
+  viewer states, which the facts settle. A choice that still divides people once the facts are known is perspectives
+  or argument.
 
 Every playbook shares her script craft ([craft.md](craft.md): one set of cases with one change at a time, the beat of a
 verdict, every view at its strongest, the big picture and the accounts, honesty, language and names) and her style

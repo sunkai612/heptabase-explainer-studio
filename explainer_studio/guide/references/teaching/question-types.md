@@ -1,6 +1,6 @@
 # Question types
 
-Contents: [The two conditions](#the-two-conditions-a-question-type-meets) · [The ten](#the-ten) ·
+Contents: [The two conditions](#the-two-conditions-a-question-type-meets) · [The eleven](#the-eleven) ·
 [Concept, the other goal: use](#concept-the-other-goal-use) ·
 [The neighbours most easily confused](#the-neighbours-most-easily-confused) ·
 [A source with several question types](#a-source-with-several-question-types)
@@ -19,7 +19,7 @@ same question type can have completely different skeletons, but all of them meet
 So "explain a paper" is not a question type: a paper is a kind of source. One paper may be answering "why should we
 believe this claim?", or "how does this new method work?".
 
-## The ten
+## The eleven
 
 <!-- generated:question-types begin: edit the source, then run scripts/release.py -->
 | Question type | `question_type` | The question | Afterwards the viewer can | Must-haves |
@@ -34,6 +34,7 @@ believe this claim?", or "how does this new method work?".
 | Argument | `argument` | Why should we believe this claim? | State the claim, the strongest evidence and the strongest objection, and judge its credibility themselves. | The claim says clearly what it does and does not assert; each piece of evidence says what it supports; the strongest objection is presented; what is still unknown is said. |
 | Perspectives | `perspectives` | On an open question, what are the views, and what does each rest on? | State the strongest version of each position and its cost, and know where they stand and why. | Each position in its strongest version; the same case tests all of them; no verdict for the viewer (a presenter who holds a position says so). |
 | Diagnosis | `diagnosis` | Something goes wrong: what is causing it, and how do we find out? | Given a new symptom, list the causes that could produce it and choose the test that best splits them, until one remains. | One concrete symptom comes first; the candidate causes are laid out before any test; each test says which candidates it rules out, and the next test is chosen to split those left; one misleading symptom points at a wrong cause, and a test shows why; the cause found is confirmed by removing it. |
+| Decision | `decision` | Which option should we choose, and when would the choice change? | Given their own conditions, choose among the options, name the criterion that decides, and say what change in the conditions would flip the choice. | The options and the conditions are stated first; every option is compared on the same criteria, with what each costs; the criterion that decides is named, and the choice for the stated conditions is given; at least one change in the conditions flips the choice, and the episode shows where. |
 <!-- generated:question-types end -->
 
 The must-haves are also a checklist. The script audience review and your self-check both use this column to see
@@ -44,8 +45,9 @@ Conceptual change here is the history of an idea: how people came to think this 
 term of the same name (Posner et al. 1982), which means a learner's own change of mind; changing the viewer's own
 wrong idea is principle 2 of [teaching/rules.md](rules.md#principles-every-presenter-follows), in every question type.
 
-Diagnosis is the kind of problem Jonassen (2000) calls troubleshooting: the viewer leaves able to find a cause, not
-only to follow how one works.
+Diagnosis and decision are two of the kinds of problem Jonassen (2000) tells apart, troubleshooting and decision
+making: the viewer leaves able to find a cause, or to choose for their own conditions, not only to follow how something
+works or why a claim holds.
 
 ## Concept, the other goal: use
 
@@ -136,6 +138,12 @@ whose "afterwards the viewer can" it is.
   wages?"), it is argument: test the main claim against its strongest rival. If it would remain (the disagreement is
   about what matters most, how a text should be read, or where a concept's line is drawn, for example "should rich
   countries open their borders?"), it is perspectives.
+- **Decision vs argument and perspectives:** argument puts one claim to the test; perspectives sets views side by side
+  with no verdict for the viewer; decision gives a choice for stated conditions and says when it would flip. If the
+  choice would still divide people once all the facts and their conditions are known, because they weigh what matters
+  differently, it is perspectives.
+- **Decision vs concept (use):** a named tool the viewer will apply to any choice (expected value) is use; choosing
+  among these options, and when that changes, is decision.
 - Scientific papers and literary studies are mostly both answering "why should we believe this claim?"; they differ in
   what the evidence looks like (data, or passages of text). That is the subject's business: see `subjects/`.
 
@@ -148,5 +156,5 @@ whose "afterwards the viewer can" it is.
 - The same source with a different viewer may have a different main question. Someone who wants to understand the
   biology asks a mechanism question; someone who wants to judge whether the author's hypothesis stands asks an argument
   question. Look at what the viewer wants to be able to do.
-- A question that seems to fit none of the ten: use the closest type and record it with
+- A question that seems to fit none of the eleven: use the closest type and record it with
   `explainer-studio gap add --kind other`.

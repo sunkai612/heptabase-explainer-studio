@@ -42,6 +42,7 @@ What each question type is, what the viewer can do afterwards and its must-haves
 | Proof | [Find the proof](question-types/proof.md) | Rebuilding until the result is "almost inevitable" is exactly what a proof asks for |
 | Concept | [Enclose a concept](question-types/concept.md) | Building a definition step by step from examples and counterexamples is what he does all the time; for the goal of use, see that section of the playbook |
 | Procedure | [Reinvent a procedure](question-types/procedure.md) | Steps that can be rebuilt into a procedure that "could not be otherwise" (a calculation, an algorithm worked by hand, how to write a proof): he states each step's judgment as inevitable, and in a new situation lets the viewer guess the next step first. A skill that needs watching a real person's hands (operating equipment, body movement) is not his way |
+| Decision | [Find where the choice flips](question-types/decision.md) | Rebuilding the comparison until the choice looks almost inevitable for the stated conditions, then moving one condition until it is not: the point where the choice flips is part of the picture. For choices whose trade-off makes sense by reasoning alone (a cost that grows faster on one side, a break-even point) |
 
 **Not a fit** (his way conflicts with the question type's must-haves; choose another presenter):
 

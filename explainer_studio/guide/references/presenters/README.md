@@ -56,7 +56,7 @@ and the sources ([teaching/plan.md](../teaching/plan.md#planning-how-many-episod
 
 | Presenter | What kind of teacher | How they make people understand | Playbooks | Files |
 |---|---|---|---|---|
-| **Theo** | The teacher at the blackboard | Rebuilds the idea step by step in pictures, until the result looks almost inevitable | Mechanism, argument, conceptual change, system, proof, concept, procedure | [theo/](theo/presenter.md) |
+| **Theo** | The teacher at the blackboard | Rebuilds the idea step by step in pictures, until the result looks almost inevitable | Mechanism, argument, conceptual change, system, proof, concept, procedure, decision | [theo/](theo/presenter.md) |
 | **Fabian** | The teacher who runs a board game | Turns the problem into a small world and lets you play a round; the result grows by itself out of each actor's choices | Mechanism, argument, system, concept | [fabian/](fabian/presenter.md) |
 | **Mason** | The teacher in the workshop | Builds a minimal version that really runs, runs it after every change, and lets what it produces say why | Procedure, mechanism, system, concept, argument, conceptual change, diagnosis | [mason/](mason/presenter.md) |
 | **Sophie** | The seminar teacher | First has you judge a concrete case, then changes one thing and has you judge again; from where the two judgments do not fit together she draws out a principle, then puts each principle, in its strongest version, to the test on the same set of cases | Perspectives, argument (normative, interpretive), concept, conceptual change | [sophie/](sophie/presenter.md) |
@@ -83,8 +83,9 @@ Each field holds for every question type the presenter has a playbook for, in th
 
 Several presenters often have a playbook for the same question type (mechanism, system, concept, argument, conceptual
 change and procedure all do), told in completely different ways. Only Sophie has perspectives, only Clio has narrative,
-and only Theo has proof: give those to them directly. Only Mason has diagnosis, but Theo could be tried, so it is
-chosen like the rest. When several can take it, choose by **the shape of the answer**, asking four questions in order:
+and only Theo has proof: give those to them directly. Only Mason has diagnosis, but Theo could be tried; only Theo has
+decision, but Fabian and Mason could be tried: those are chosen like the rest. When several can take it, choose by
+**the shape of the answer**, asking four questions in order:
 
 > **One (ask only for argument and concept): if all the facts were known, would the disagreement remain?**
 > Yes (the disagreement is over what matters most, how a passage should be read, or where a concept's line is drawn by
@@ -103,14 +104,14 @@ chosen like the rest. When several can take it, choose by **the shape of the ans
 > chose this road among several roads or plans, when they could have chosen another) → Clio.
 > No (the answer holds in another place or another era) → ask question three.
 >
-> **Three (ask only for mechanism, system, argument and conceptual change): take away "several actors, each with their
-> own aims, making choices and affecting each other": is the answer still there?**
+> **Three (ask only for mechanism, system, argument, conceptual change and decision): take away "several actors, each
+> with their own aims, making choices and affecting each other": is the answer still there?**
 > No (the answer grows out of many actors each acting on their own interests or rules and affecting each other) →
 > Fabian.
 > Yes (the answer lies in a structure: an equation, a machine, a program, data) → ask question four.
 >
-> **Four (ask only for mechanism, system, argument, conceptual change and diagnosis): take away "run it once" and allow
-> only reasoning: does the answer still make sense?**
+> **Four (ask only for mechanism, system, argument, conceptual change, diagnosis and decision): take away "run it once"
+> and allow only reasoning: does the answer still make sense?**
 > No (the behaviour only shows when run, and there is no easy formula) → Mason.
 > Yes → Theo; when the viewer chose the "build a small toy and run it for you" telling in the opening presenter
 > probe, Mason.
@@ -138,6 +139,7 @@ the answer includes chance).
 | Conceptual change | How an idea changed | none | Run the old method until it breaks: the old method built and running right, then run until it breaks; the new method first produces the same answer, then pays its bill | How an intuition was overruled: the viewer judges a case by the old intuition, one change and it no longer holds, then say who changed it and in which year | Same question, two tables: the time the old idea was chosen and the time it was replaced, compared on the same seat chart | The old intuition is still in the viewer's head and was later changed by an institution or a ruling → Sophie; by question two (the change of idea falls on two dated decisions) → Clio; when both Sophie and Clio make sense (an intuition changed by a law or a ruling), by how the question is asked: "on what grounds does the old intuition fail?" → Sophie, "why that year, and why not before?" → Clio; the old idea is an old method that can be built → Theo or Mason, by the presenter probe; anything else (a worldview, how a discipline's ideas changed) → Theo |
 | Proof | Find the proof: believe it first, then find the key idea and where it comes from, saying why at every step | none | none | none | none | Theo |
 | Diagnosis | none; could be tried, with a draft playbook | none | Narrow down the cause: the toy reproduces the fault, one card per candidate cause, each run a test that crosses some out; one misleading symptom cleared by a run | none | none | By question four: the fault shows when run → Mason; the candidates are told apart only by reasoning about what each would produce, with nothing to run → Theo |
+| Decision | Find where the choice flips: the options as columns on the same criteria, each row built from one concrete case; one condition slid along a number line until the cost lines cross | could be tried, with a draft playbook | could be tried, with a draft playbook | none | none | By questions three and four: what each option brings depends on how other actors respond → Fabian; which option wins only shows when run → Mason; otherwise Theo |
 | Narrative | none | none | none | none | Walk the crossroads: three or four crossroads on the big-picture map, each side's goal cards side by side, a guess first, the roads not taken left as dashed lines | Clio |
 
 ## Precedents
@@ -183,6 +185,9 @@ presenter probe" means: decide by which telling the viewer chose in the opening 
 | A historians' debate: was partition the result of British divide and rule? | Perspectives or argument | Clio tells the narrative first, then Sophie the debate; when the dispute is over the causes of one event with the record of that time as evidence, it is argument, for Clio | The viewer can judge only once they have the course of events being debated |
 | This training run's loss became NaN at step 3,000: why, and how do you find out? | Diagnosis | Mason | The viewer wants to find the cause next time, among several (the learning rate, one bad batch, a division by zero), not how divergence works; each test is a run |
 | Why a car will not start: the battery, the starter or the fuel? | Diagnosis | Theo, with a draft playbook (Mason if the presenter probe chose his telling) | Each candidate predicts different signs (do the lights dim? is there a click?), so reasoning alone tells them apart |
+| Should this table get an index? | Decision | Theo | Faster reads against slower writes makes sense by reasoning; the choice flips when writes outnumber reads by enough |
+| Which cache eviction policy for this workload? | Decision | Mason, with a draft playbook | Which policy wins only shows when run on the workload; there is no easy formula |
+| Should we cut prices when a rival does? | Decision | Fabian, with a draft playbook | What each option brings depends on how the rival and the customers respond |
 | Why the chain rule holds | Proof | Theo | Running it correctly does not mean it must hold |
 | Why people stopped believing heat is a fluid | Conceptual change | Theo | The old idea is a worldview; the viewer does not hold it, and it cannot be made into a toy that runs |
 | Why criminal law widened the bounds of self-defence | Conceptual change | Sophie | The old intuition ("hitting back is just a brawl") is still in the viewer's head, and was later changed by rulings and guidance |
@@ -221,8 +226,9 @@ episode. Nothing in the plan marks it: the missing playbook decides it, and the 
 
 - **When to choose a presenter without a playbook:** when the shape of the answer fits only a presenter without a
   playbook for this question type (and the question type is not in their "not a fit" list), choose them, even if other
-  presenters have a playbook. (Today this is Theo's diagnosis: a symptom whose candidate causes are told apart only by
-  reasoning.)
+  presenters have a playbook. (Today these are Theo's diagnosis, a symptom whose candidate causes are told apart only by
+  reasoning; and Fabian's and Mason's decision, a choice that depends on how other actors respond or only shows when
+  run.)
 - **When no presenter has a playbook for the episode's question type, or none fits its shape:** choose, by the shape of
   the answer, the presenter whose way comes closest to meeting the question type's must-haves; prefer the series'
   presenter when they fit equally. There are no presenters outside this roster. Record the gap with

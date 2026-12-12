@@ -56,5 +56,11 @@ What each question type is, what the viewer can do afterwards and its must-haves
 - **Perspectives:** runs produce a winner; perspectives needs each view in its strongest version and no verdict for the
   viewer.
 
+**Could be tried** (his way can meet the question type's must-haves, but there is no playbook yet; an episode of it
+uses a draft playbook):
+
+- **Decision:** when which option wins only shows when run (a cache policy on a real workload), each option runs on the
+  same input, and turning a knob on the condition shows where the winner changes.
+
 Every playbook shares his script craft ([craft.md](craft.md): a toy that really runs, the beat of a run, laying it out
 and stepping down, honesty, language) and his style ([style.md](style.md): the workbench).

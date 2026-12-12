@@ -67,6 +67,9 @@ What each question type is, what the viewer can do afterwards and its must-haves
 - **Procedure:** the viewer is not meant to do something on their own in a new situation afterwards.
 - **Diagnosis:** that one time cannot be run again to test a candidate, and the viewer is not meant to find the cause
   of a new fault afterwards. When historians dispute the causes of one event, it is argument.
+- **Decision:** her crossroads are other people's choices, made once and judged with what they knew then; a decision is
+  the viewer's own choice in their own conditions, and says when it would flip. Why a group chose one road back then is
+  narrative.
 
 Every playbook shares her script craft ([craft.md](craft.md): one big-picture map, the beat of a crossroads, zooming in
 and out, honesty, names and years) and her style ([style.md](style.md): the map table).
