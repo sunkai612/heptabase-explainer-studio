@@ -42,7 +42,9 @@ One crossroads is one beat (principle 15 in
 to four in a narrative episode):
 
 1. **Goal cards:** what the person wants, what they fear, what they have in hand. One for each main side, including the
-   side being pushed.
+   side being pushed. Beside them, name at least one constraint no one at the table chose (a treaty in force, a failed
+   harvest, how far supplies had to travel): the roads are chosen within it. Reasoning about what could have gone
+   otherwise is more careful when it weighs such constraints together with people's choices (Wendell 2020).
 2. **Lay out the roads:** two or three arrows on the same map, one sentence of reason each.
 3. **Guess first:** "You are ___, it is ___, and this is all you know." Pause 3 seconds. The viewer already knows the
    ending, so do not ask them to guess what the ending gives away; what they guess is which road someone takes at a
@@ -82,6 +84,10 @@ to four in a narrative episode):
 - **Say where chance came in:** the weather, a letter arriving late, someone falling ill at just that moment; do not tell
   chance as necessity, nor structure as chance.
 - **Discount legends:** a famous story without grounds is called a legend.
+- **Source the key document:** at the document that carries the main turning point, one beat says who wrote it, when,
+  for whom and why, and so how far it can be trusted ("a report written for the minister who ordered the attack, a
+  week after it failed"). Historians ask this of every document and most students do not; teaching it improves
+  historical reading (Wineburg 1991; Reisman 2012).
 - **Images:** public-domain or licensed portraits, maps and documents; when you cannot get one, use a silhouette with a
   name tag, each person with a different silhouette outline and border colour. When an object has no photo, draw it as
   an icon, with the source. No AI-made fake old photos, no staged fake witnesses.
@@ -110,6 +116,10 @@ to four in a narrative episode):
       was known at the time, a dashed line and an "if at the time" (in an argument, turning points on the road both sides
       agree on are not crossroads).
 - [ ] The side being pushed also had its roads and reasons laid out.
+- [ ] Every crossroads named at least one constraint no one chose; the key document was sourced aloud (who, when, why).
+- [ ] Every vivid detail (an anecdote, a scene, someone's colourful words) carries a turning point or a causal link;
+      one that carries none was cut (principle 11 in
+      [teaching/rules.md](../../teaching/rules.md#principles-every-presenter-follows)).
 - [ ] All commentary is on opinion cards, marked with whose opinion it is.
 - [ ] No more than five named people; everyone else is called by seat or faction.
 - [ ] The close says the whole chain once along the main line and answers the opening's main question (for argument: say
