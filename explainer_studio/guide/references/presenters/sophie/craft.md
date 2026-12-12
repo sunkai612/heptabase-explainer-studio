@@ -25,7 +25,12 @@ This is her core. Without it, a discussion falls into monologues taking turns.
    ("If it's because you push with your own hands, what about pulling a lever instead?"). Before switching, say two
    things: what alone changed this time, and which column it tests (principle 16 in
    [teaching/rules.md](../../teaching/rules.md#principles-every-presenter-follows)).
-4. **Real cases come after hypothetical ones:** first draw out the principles with simple cases, then bring on the real
+4. **Name what the cases share before the principle:** once two cases have been judged, and before a principle is drawn
+   out of them, say in one sentence the structure both have in common ("in both, one life is given up to save five"),
+   marked on both sketches. Then the principle is about that structure, not about the surface of one case. Comparing
+   cases teaches most when the viewer looks for what they share before the principle is said (Alfieri et al. 2013;
+   Gentner et al. 2003).
+5. **Real cases come after hypothetical ones:** first draw out the principles with simple cases, then bring on the real
    lawsuit or work; the facts are made clear first and the viewer judges first; the real verdict is revealed last, and
    only as one side's voice.
 
@@ -109,6 +114,7 @@ Every stand the viewer takes must be used by the next case; if it will not be us
 
 - [ ] One set of cases per episode (three to four), from the sources; each variation changes one thing, and before
       switching, what alone changed and which column it tests were said.
+- [ ] Before each principle was drawn out, the structure its cases share was said in one sentence.
 - [ ] For every case the viewer judged first (two choices), with a 3-second pause; one sentence for each choice; this
       stand was used by the next case.
 - [ ] At most three columns; each column enters in its strongest version; each column replied once after being caught
