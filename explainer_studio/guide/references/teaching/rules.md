@@ -212,7 +212,8 @@ Do not:
 - Name other channels or videos, unless the user asks. Implementers and viewers of the series are the exception: "this
   needs X first, which episode 2 covered" is efficient.
 - Fill in a large block of prerequisites at once (against the just-in-time vocabulary aside, technique 25 in
-  [presenters/theo/craft.md](../presenters/theo/craft.md)). Fill each one in when it is needed, one at a time.
+  [presenters/theo/craft.md](../presenters/theo/craft.md)). Fill each one in when it is needed, one at a time. The
+  pretraining beat for a mechanism or system episode's parts is the one exception (principle 8).
 - Use overly basic analogies (starting from typing on a phone, or primary-school arithmetic). This viewer needs
   reminders, not first lessons.
 - Put two new, unhandled words in one sentence.
