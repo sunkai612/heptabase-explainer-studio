@@ -81,3 +81,5 @@ every line of narration pointing at the picture, honesty.
 - [ ] (Long version) the strange preview in the roadmap is paid off later; for the short version write "not
       applicable to the short version".
 - [ ] The close is a reframe, not a summary.
+- [ ] The close returns to the opening intuition, guess or foil and says which part of it held and what changed, so
+      the old idea is settled rather than left beside the new one.
