@@ -80,8 +80,9 @@ Use this with either skeleton when the audience description says the viewer alre
 difficulties they will not have, what can go fast. The steps a novice needs cost this viewer time and can even hinder
 them (Kalyuga et al. 2003); the symptom is "I already knew this".
 
-**Leave out:** the standard account and its prosecution when the viewer does not hold it (one sentence when they do);
-recaps between acts; reminders of words the description says they know.
+**Leave out:** the standard account and its prosecution when the viewer does not hold it (one or two sentences when they
+do, as for [a misconception](../../../teaching/rules.md#handling-a-misconception)); recaps between acts; reminders of
+words the description says they know.
 **Coarser steps:** the links the description says they know go by together in one picture, a sentence each; the time
 goes to the links that are new to them, built one beat each as before. One guess beat, at the condition change they are
 least likely to predict.
