@@ -196,9 +196,10 @@ Handle each word by its level in the vocabulary in the research notes ([teaching
 
 Do not:
 
-- Say "Do you remember...?" or "You have probably seen this in such-and-such video." It tests the viewer, and those who
-  forgot feel it is their fault. **But "guess first" or "think for a moment about what happens next" is good:** recall
-  and guessing as practice, with the answer two or three seconds later, not as a test. A wrong guess itself teaches
+- Ask for cold recall of what this video did not teach: "Do you remember...?" or "You have probably seen this in
+  such-and-such video." It tests the viewer, and those who forgot feel it is their fault. **But "guess first", "think
+  for a moment about what happens next" or recalling a link this episode taught is good:** recall and guessing as
+  practice, with the answer two or three seconds later, not as a test. A wrong guess itself teaches
   ([guess beats](#guess-beats)).
 - Say a paper's names when the viewer does not want the symbols. Put them only as small labels on screen: the original
   plus one line in the narration language (for example "QK circuit: where to look"). The narration
@@ -253,6 +254,10 @@ a lot.
   about. It is often the best opening question.
 - When revealing, you can say what the common answer is ("most people pick B"), so those who guessed wrong do not feel
   embarrassed.
+- **In an episode longer than about 8 minutes, the viewer retrieves at least once.** At one seam, the recap stops
+  before the next link of the chain this episode built and leaves it blank, pauses, then reveals it with the sentence
+  and picture it was taught with (principle 11). Recalling a link teaches more than hearing it again (Adesope et al.
+  2017). It is asked like a guess, as a person talking, and does not count toward the zero to two.
 
 ### The takeaway card
 
