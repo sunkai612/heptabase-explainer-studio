@@ -33,6 +33,10 @@ makes every chat on your computer use the command from your branch's latest comm
 `uv run python scripts/use_release.py` goes back to the release. Then make an episode with it, as a user would. The
 other commands to run before sending are in [AGENTS.md](AGENTS.md#commands).
 
+To keep a build of your own without `uv tool`, `uv run python scripts/use_local_build.py` installs a commit into its own
+virtual environment under `~/.local/share/explainer-studio-local-builds/`; sourcing that folder's `activate` puts it
+first on PATH in that shell and the agent started from it, and `explainer-studio-dev` runs your working tree there.
+
 The skill that installs the command is in the Heptabase plugin. Send changes to it to
 [heptameta/heptabase-agent-plugins](https://github.com/heptameta/heptabase-agent-plugins).
 
