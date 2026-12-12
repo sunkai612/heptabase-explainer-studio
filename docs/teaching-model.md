@@ -23,7 +23,10 @@ rest of the model:
   for that, depend only on the kind of question it answers. How to get there is a teacher's way, and very different
   ways can reach the same outcome.
 - **An episode keeps one way.** Each episode is taught by one presenter, in that presenter's way from start to finish;
-  different teachers' ways are never averaged together.
+  different teachers' ways are never averaged together. What is never averaged is the presenter's world, voice and
+  spine objects. Within one way, the viewer exploring before the explanation is expected: Mason runs the toy before
+  saying why, Sophie collects verdicts before drawing out the principle. Exploring before being told makes the telling
+  work better (Schwartz & Bransford 1998); keeping one way per episode is a design judgment, not a tested result.
 
 The principles every presenter follows (start from the model already in the viewer's head, make them want the answer
 before giving it, concrete before abstract, one core idea per video, and more) are in

@@ -51,7 +51,10 @@ Basis: about 80 teaching examples across subjects and audiences, and research on
 research names it; one marked author practice rests on the examples alone. When two principles pull in different
 directions, the one with research behind it wins. Tone, pace, how much
 humour, length, the form of the close and when to name things belong to the presenter's style and playbook, and the
-presenter decides them. **A presenter uses one style; never average different teachers' ways together.**
+presenter decides them. **A presenter uses one style; never average different teachers' ways together.** What is never
+averaged is the presenter's world, voice and spine objects: a Theo episode does not turn into Fabian's board game
+halfway. Within that one way, letting the viewer explore before the explanation (guess, judge, watch it run) is
+expected, not a second way.
 
 1. **Aim at this viewer's starting point.** Whether something is easy to teach is not absolute. The same explanation
    is just right for one person and too fast or too slow for another. Example: a tensor lecture with no animation,

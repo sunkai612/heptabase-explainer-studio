@@ -23,6 +23,8 @@ in [UPGRADING.md](UPGRADING.md).
 
 - The shared teaching principles name the research behind them or are marked author practice, and when two pull in
   different directions the agent follows the one with research behind it.
+- An episode keeps one presenter's world, voice and spine objects throughout, and that presenter may still let the
+  viewer guess, judge or watch something run before explaining it.
 
 ## [1.3.0] - 2026-10-22
 
