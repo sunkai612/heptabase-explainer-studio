@@ -257,7 +257,8 @@ a lot.
 - **In an episode longer than about 8 minutes, the viewer retrieves at least once.** At one seam, the recap stops
   before the next link of the chain this episode built and leaves it blank, pauses, then reveals it with the sentence
   and picture it was taught with (principle 11). Recalling a link teaches more than hearing it again (Adesope et al.
-  2017). It is asked like a guess, as a person talking, and does not count toward the zero to two.
+  2017), not yet tested on explainer videos. It is asked like a guess, as a person talking, and does not count toward
+  the zero to two.
 
 ### The takeaway card
 
