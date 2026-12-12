@@ -59,8 +59,9 @@ QUESTION_TYPE_BY_NAME_MAP: dict[str, QuestionType] = {
             "conceptual-change", "Conceptual change",
             "How did people come to think this way, and where did the old idea fall short?",
             "Say why the old idea was reasonable, where it broke down, and what the new idea gains and costs.",
-            "The old idea is presented as reasonable; where it breaks down is concrete; the cost of the new idea "
-            "is stated too."),
+            "The old idea is presented as reasonable, with what it got right shown before it breaks down; where it "
+            "breaks down is concrete; the new idea's gain is something it lets people do or explain that the old one "
+            "could not; the cost of the new idea is stated too."),
         QuestionType(
             "argument", "Argument", "Why should we believe this claim?",
             "State the claim, the strongest evidence and the strongest objection, and judge its credibility "
