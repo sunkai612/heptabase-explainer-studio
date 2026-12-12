@@ -2,7 +2,8 @@
 
 `deliver` checks the render and its automatic checks, moves the video, subtitles and cover to the series root as
 `<NN>-<title>` (the subtitles as `<NN>-<title>.<language code>.srt`, in the episode's language), and keeps a delivery
-record in `delivery-records/<delivered time>/` with the timeline and script that went into it. Only the latest
+record in `delivery-records/<delivered time>/` with the timeline and script that went into it, and the script audience
+review the script was read in. Only the latest
 deliverable is kept, so the video at the series root is always the latest delivery's; the records are kept forever. A
 record names the Explainer Studio version that delivered and any other versions used on the episode since the previous
 delivery.
@@ -24,6 +25,7 @@ from .explainer_studio_versions import clear_versions_since_last_delivery, list_
 from .file_io import get_current_time, load_json_model, load_yaml_model, write_json_model
 from .paths import Series
 from .plan import list_raw_episode_ids, load_plan, read_raw_plan
+from .schemas.audience_review import ScriptReviews
 from .schemas.automatic_checks import AutomaticChecks
 from .schemas.delivery_record import DeliveredFiles, DeliveredSubtitles, DeliveryRecord
 from .schemas.script import Script, compute_script_narration_digest
@@ -31,6 +33,8 @@ from .schemas.timeline import Timeline
 from .script import load_script
 
 DELIVERY_RECORD_FILE_NAME = "metadata.json"
+# the script audience review as it stood at the delivery: rounds read later, while fixing a comment, are not in it
+DELIVERED_SCRIPT_REVIEWS_FILE_NAME = "script-audience-reviews.yaml"
 
 
 @dataclass
@@ -107,6 +111,14 @@ def load_delivered_script(series: Series, record_dir_path: Path) -> Script | Non
     return load_yaml_model(Script, script_file_path,
                            series.convert_path_to_production_relative_path(script_file_path)) \
         if script_file_path.exists() else None
+
+
+def load_delivered_script_reviews(series: Series, record_dir_path: Path) -> ScriptReviews | None:
+    """The script audience review as it stood at a delivery, or None for a delivery made before `deliver` kept it."""
+    script_reviews_file_path = record_dir_path / DELIVERED_SCRIPT_REVIEWS_FILE_NAME
+    return load_yaml_model(ScriptReviews, script_reviews_file_path,
+                           series.convert_path_to_production_relative_path(script_reviews_file_path)) \
+        if script_reviews_file_path.exists() else None
 
 
 # Delivering ---------------------------------------------------------------------------------------------------------
@@ -203,6 +215,8 @@ def deliver(series: Series, episode_id: str, should_check_notes: bool = True) ->
     try:
         shutil.copyfile(episode_paths.render_timeline_file_path, record_dir_path / "timeline.json")
         shutil.copyfile(episode_paths.script_file_path, record_dir_path / "script.yaml")
+        if episode_paths.script_reviews_file_path.is_file():
+            shutil.copyfile(episode_paths.script_reviews_file_path, record_dir_path / DELIVERED_SCRIPT_REVIEWS_FILE_NAME)
         write_json_model(record_dir_path / DELIVERY_RECORD_FILE_NAME, record)
     except BaseException:
         shutil.rmtree(record_dir_path, ignore_errors=True)

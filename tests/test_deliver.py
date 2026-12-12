@@ -82,8 +82,8 @@ def test_deliver_moves_the_files_keeps_every_record_and_replaces_the_previous_vi
     assert video.exists() and (series.root_dir_path / subtitles.file_name).exists()
     assert (series.root_dir_path / first.files.cover_file_name).exists()
     assert not series.get_episode_paths("ep01").render_video_file_path.exists()
-    assert {path.name for path in first_result.record_dir_path.iterdir()} == {"metadata.json", "timeline.json",
-                                                                              "script.yaml"}
+    assert {path.name for path in first_result.record_dir_path.iterdir()} == {
+        "metadata.json", "timeline.json", "script.yaml", "script-audience-reviews.yaml"}
     assert set(json.loads((first_result.record_dir_path / "metadata.json").read_text(encoding="utf-8"))) == {
         "delivered_at", "explainer_studio_version", "earlier_explainer_studio_versions", "files"}
 

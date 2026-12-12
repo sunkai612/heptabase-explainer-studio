@@ -638,7 +638,9 @@ charged, so it gets a line with its estimate even though its beat failed.
 (`delivered_at`, `explainer_studio_version`, `earlier_explainer_studio_versions`, `files` with `video_file_name`,
 `cover_file_name` and `subtitles`, a list of `{language_code, file_name}` with one subtitle file per language, named
 `<NN>-<title>.<language code>.srt`; today one, in the episode's language; every name is a file in the series folder,
-never a path), plus the `timeline.json` and `script.yaml` of that delivery. The folder is named by the UTC delivered
+never a path), plus the `timeline.json` and `script.yaml` of that delivery and `script-audience-reviews.yaml`, the
+episode's `audience-reviews/script.yaml` as it stood then (missing in records made before Explainer Studio kept it). The
+folder is named by the UTC delivered
 time, such as `2026-10-06T140211Z`, so the folders sort in delivery order; `delivered_at` gives the time in the user's
 local time. The video in the series folder is the newest record's. `earlier_explainer_studio_versions` lists the other
 Explainer Studio versions used on the episode since the previous delivery (empty when the version did not change).
