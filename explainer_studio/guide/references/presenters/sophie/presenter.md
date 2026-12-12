@@ -33,9 +33,9 @@ only one question type is written in that playbook ([presenters/README.md](../RE
 What she adds: she strengthens every position herself, replies for every view, uses every vote and sources every
 "most people". Her core is "the same set of cases, one change at a time", not the lecture hall or the seminar frame.
 
-That core has research behind it: comparing cases side by side, before the principle is said, teaches more than
-studying the same cases one by one (Alfieri et al. 2013). The Socratic questioning and the seminar frame are expert
-practice, with no measured effect on learning.
+That core has research behind it: comparing cases side by side teaches more than studying the same cases one by
+one, and more still when the principle is said after the comparison (Alfieri et al. 2013). The Socratic questioning
+and the seminar frame are expert practice, with no measured effect on learning.
 
 ---
 
