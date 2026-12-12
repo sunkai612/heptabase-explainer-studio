@@ -62,6 +62,13 @@ make; in a mechanism, the conditions that really make it run wrong (the same var
 step is too big; deeper stacks that will not train). No typos. If you cannot find a mistake that really happens, do not
 invent one.
 
+**The wrong guesses:** before writing the beats, list in `design.md` the two or three wrong guesses a viewer would
+really make about the toy (from the audience's misconceptions, or what the previous version suggests), and give each one
+a run that settles it: the wrong guess is an option on screen (or voiced, "you might expect it to get faster", where the
+viewer would not really ask), the run decides, and the one sentence says what the guess missed. A demonstration watched
+without a prediction teaches little; predicting first, then seeing the run and its explanation, teaches more
+(Crouch et al. 2004; predict, observe, explain: White & Gunstone 1992).
+
 ## C. Lay it out, then step down
 
 Use it to see a pattern or the whole picture (most common in mechanism and system):
@@ -112,6 +119,8 @@ Use it to see a pattern or the whole picture (most common in mechanism and syste
 - [ ] Every beat: what to look for this time, change one thing, pause to let the viewer think (ask only when they would
       really want to), run, check the answer, one sentence of why.
 - [ ] The one or two mismatches are mistakes that really happen; once fixed, the cause can be said.
+- [ ] The two or three typical wrong guesses are listed in `design.md`, and a run settled each, with what it missed
+      said.
 - [ ] Every layout first says what to look for, and every pattern steps down to one run with its cause said.
 - [ ] The close sets it beside the real thing and says what the toy left out.
 - [ ] Code on screen is never more than three lines at once; nothing that could be drawn is shown as code.
