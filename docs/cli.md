@@ -124,7 +124,8 @@ Write the script audience review prompt to a file and print its path and the rou
 explainer-studio script validate EPISODE [--series PATH]
 ```
 
-Check script.yaml's format and ids; warn about long lines, a short episode and known misreadings.
+Check script.yaml's format and ids; warn about long lines, a short episode, known misreadings, a taught term never said
+and an unfamiliar term not taught.
 
 - `--series PATH`: The series folder (default: found by walking up from the current folder).
 

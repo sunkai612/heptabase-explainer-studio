@@ -32,11 +32,12 @@ capacity ([teaching/plan.md](plan.md)).
 | Sound too quiet or clipping | Sound that is hard to hear or harsh always causes trouble | `render` normalizes the mix to −16 LUFS with true peak ≤ −1.5 dBTP (it measures first, then adjusts) |
 | Narration made before a fresh audience reviewer has read every scene | A scene a reviewer got lost in will lose viewers | `narrate` refuses until every scene has been read and every scene lost in its latest read has been read again ([below](#the-script-audience-review)) |
 
-Two rules are not checked by a program. You follow them:
+Two rules are not fully checked by a program. You follow them:
 
 - **Unfamiliar terms are handled before they are used.** A term the viewer said they do not know, used without being
   handled, always makes them stuck. The plan's `audience.unfamiliar_terms` go to the script audience reviewer, which
-  flags any term used before it is explained. Handle each one as described in
+  flags any term used before it is explained; `script validate` warns about one the narration says when no episode up
+  to this one has it in its `taught_terms`. Handle each one as described in
   [the viewer who has seen it and forgotten](#the-viewer-who-has-seen-it-and-forgotten).
 - **The video follows the plan the user agreed to.** The user agreed to the plan; a video that does not follow it makes
   that agreement meaningless. Scenes follow the episode's `outline`: no step missing, no change of order, no content

@@ -19,7 +19,8 @@ def script() -> None:
 @click.argument("episode_id", metavar="EPISODE")
 @add_series_option
 def validate(episode_id: str, series_path: Path | None) -> None:
-    """Check script.yaml's format and ids; warn about long lines, a short episode and known misreadings."""
+    """Check script.yaml's format and ids; warn about long lines, a short episode, known misreadings, a taught term
+    never said and an unfamiliar term not taught."""
     series = open_series(series_path, episode_id)
     loaded = load_script(series, episode_id)
     beats = loaded.list_beats()

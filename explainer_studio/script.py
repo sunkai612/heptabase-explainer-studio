@@ -2,13 +2,21 @@
 
 from __future__ import annotations
 
+import re
+
 from . import languages
 from .file_io import load_yaml_model
 from .narration_providers import NarrationProviderName
 from .paths import Series
 from .plan import load_plan
+from .schemas.plan import Plan
 from .schemas.script import Beat, Script
 
+# Letters before this code point (Latin, Greek, Cyrillic ...) belong to scripts that put spaces between words, so a term
+# written in them must not match inside a longer word; Chinese, Japanese and Korean terms match anywhere.
+FIRST_UNSPACED_SCRIPT_CODE_POINT = 0x2E80
+# Endings a term may take and still be the term (an English plural).
+TERM_ENDINGS = ("es", "s")
 # A short estimate usually means reasoning steps were squeezed into single beats.
 MIN_ESTIMATE_TO_PLAN_RATIO = 0.8
 SCENE_TRANSITION_SECONDS = 1.0
@@ -59,7 +67,60 @@ def find_script_warnings(series: Series, episode_id: str, script: Script) -> lis
         warnings.append(f"the episode will run about {estimated_seconds / 60:.1f} min, under 80% of the planned "
                         f"{episode.estimated_duration_seconds / 60:.1f} min; reasoning steps may be squeezed into "
                         "single beats")
+    warnings += find_term_warnings(plan, episode_id, script)
     warnings += languages.find_misreading_warnings(language_code,
                                                    [(beat.id, beat.spoken_text_override or beat.narration_text)
                                                     for beat in script.list_beats()])
+    return warnings
+
+
+def _normalize_term_text(text: str) -> str:
+    return re.sub(r"[\s\-\u2010\u2011]+", " ", text).casefold().strip()
+
+
+def _check_is_spaced_script_character(character: str) -> bool:
+    return character.isalnum() and ord(character) < FIRST_UNSPACED_SCRIPT_CODE_POINT
+
+
+def _check_does_text_use_term(text: str, term: str) -> bool:
+    """Whether `text` says `term`, ignoring case, hyphens and an English plural ending; a term in a spaced script
+    (English) matches whole words only."""
+    normalized_text, normalized_term = _normalize_term_text(text), _normalize_term_text(term)
+    if not normalized_term:
+        return False
+    start = normalized_text.find(normalized_term)
+    while start >= 0:
+        end = start + len(normalized_term)
+        if _check_is_spaced_script_character(normalized_term[-1]):
+            end += next((len(ending) for ending in TERM_ENDINGS if normalized_text.startswith(ending, end)), 0)
+        is_whole_at_start = not (start > 0 and _check_is_spaced_script_character(normalized_term[0])
+                                 and _check_is_spaced_script_character(normalized_text[start - 1]))
+        is_whole_at_end = not (end < len(normalized_text) and _check_is_spaced_script_character(normalized_term[-1])
+                               and _check_is_spaced_script_character(normalized_text[end]))
+        if is_whole_at_start and is_whole_at_end:
+            return True
+        start = normalized_text.find(normalized_term, start + 1)
+    return False
+
+
+def find_term_warnings(plan: Plan, episode_id: str, script: Script) -> list[str]:
+    """Taught terms the narration never says, and unfamiliar terms it says that no episode up to this one teaches."""
+    episode = plan.find_episode(episode_id)
+    episodes_so_far = plan.episodes[:plan.episodes.index(episode) + 1]
+    taught_terms_so_far = {_normalize_term_text(term) for episode_so_far in episodes_so_far
+                           for term in episode_so_far.taught_terms}
+    beats = script.list_beats()
+    warnings = []
+    for term in episode.taught_terms:
+        if not any(_check_does_text_use_term(beat.narration_text, term) for beat in beats):
+            warnings.append(f"taught term {term!r} never appears in the narration; teach it, or update the plan's "
+                            "taught_terms if the episode calls it something else")
+    for term in plan.audience.unfamiliar_terms:
+        if _normalize_term_text(term) in taught_terms_so_far:
+            continue
+        first_beat = next((beat for beat in beats if _check_does_text_use_term(beat.narration_text, term)), None)
+        if first_beat is not None:
+            warnings.append(f"beat {first_beat.id}: uses the unfamiliar term {term!r}, which neither this episode nor "
+                            "an earlier one has in its taught_terms; teach it here and add it to taught_terms, or "
+                            "leave it out")
     return warnings

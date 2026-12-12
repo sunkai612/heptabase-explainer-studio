@@ -85,7 +85,8 @@ Narration providers and their fields:
 | `macos-say` | `voice`, `words_per_minute` (free, macOS only, mechanical voice: for trying things) |
 
 `taught_terms` and `takeaway` feed the script audience review of later episodes ("what earlier episodes taught").
-When the script departs from them, update the plan.
+`script validate` warns when the narration never says a taught term, or says an unfamiliar term that no episode up to
+this one has in its `taught_terms`. When the script departs from them, update the plan.
 
 <!-- generated:plan begin: edit the source, then run scripts/release.py -->
 **Plan**
