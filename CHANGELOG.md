@@ -20,8 +20,7 @@ in [UPGRADING.md](UPGRADING.md).
 
 - The script audience review prompt lists the words the viewer learned in earlier episodes and the unfamiliar words
   they do not know yet, and the reviewer names the beat that first explains each one (`unfamiliar_term_explanations`).
-- The shared teaching principles name the research behind them or are marked author practice, and when two pull in
-  different directions the agent follows the one with research behind it.
+- The shared teaching principles name the research behind them or are marked author practice.
 - An episode keeps one presenter's world, voice and spine objects throughout, and that presenter may still let the
   viewer guess, judge or watch something run before explaining it.
 - The question types reference notes that the conceptual change question type is the history of an idea, not the

@@ -48,10 +48,9 @@ Two rules are not fully checked by a program. You follow them:
 ## Principles every presenter follows
 
 Basis: about 80 teaching examples across subjects and audiences, and research on learning. A principle that rests on
-research names it; one marked author practice rests on the examples alone. When two principles pull in different
-directions, the one with research behind it wins. Tone, pace, how much
-humour, length, the form of the close and when to name things belong to the presenter's style and playbook, and the
-presenter decides them. **A presenter uses one style; never average different teachers' ways together.** What is never
+research names it; one marked author practice rests on the examples alone. Tone, pace, how much humour, length, the
+form of the close and when to name things belong to the presenter's style and playbook, and the presenter decides
+them. **A presenter uses one style; never average different teachers' ways together.** What is never
 averaged is the presenter's world, voice and spine objects: a Theo episode does not turn into Fabian's board game
 halfway. Within that one way, letting the viewer explore before the explanation (guess, judge, watch it run) is
 expected, not a second way.
@@ -120,7 +119,7 @@ expected, not a second way.
     discount legends, state controversies, separate the author's argument from the consensus. For every named idea,
     say **what it is not and where it fails**. When there is a value judgment, let the viewer know where the presenter
     stands. Each field's honesty rules are in its subject reference. Author practice, and a norm of accuracy rather
-    than a claim about learning: it never gives way to a principle with research behind it.
+    than a claim about learning.
 13. **Neither completeness nor clarity is compromised; only how much goes into each episode can change.** Every key
     argument, example, person, number and quotation in this scope (the part the user chose, when they chose only a
     part) has a place on the coverage map, and the video really teaches the "complete" the user expects. Do not drop

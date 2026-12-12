@@ -15,7 +15,7 @@ and each episode's question type ([teaching/question-types.md](../teaching/quest
 A script can state as fact something the sources never said, and a viewer cannot tell. So each episode's `design.md`
 has a claim table, filled while writing the script: every factual claim the script makes (a number, a date, a result,
 a quotation, what a program does) beside the source passage it rests on, located as the source reference says (page,
-section, figure, file and line). A beat's `citation` points at the same passage.
+section, figure, file and line). When a beat has a `citation`, it points at the same passage.
 
 - A claim with no passage is cut, or said as the presenter's own reading ("one reading is", "probably").
 - A claim that needs an expert you cannot reach is said with its doubt, and recorded as a gap with
