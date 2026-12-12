@@ -74,7 +74,8 @@ def find_script_warnings(series: Series, episode_id: str, script: Script) -> lis
     return warnings
 
 
-def _normalize_term_text(text: str) -> str:
+def normalize_term_text(text: str) -> str:
+    """A term or text as terms are compared: ignoring case, and hyphens or line breaks between words."""
     return re.sub(r"[\s\-\u2010\u2011]+", " ", text).casefold().strip()
 
 
@@ -85,7 +86,7 @@ def _check_is_spaced_script_character(character: str) -> bool:
 def _check_does_text_use_term(text: str, term: str) -> bool:
     """Whether `text` says `term`, ignoring case, hyphens and an English plural ending; a term in a spaced script
     (English) matches whole words only."""
-    normalized_text, normalized_term = _normalize_term_text(text), _normalize_term_text(term)
+    normalized_text, normalized_term = normalize_term_text(text), normalize_term_text(term)
     if not normalized_term:
         return False
     start = normalized_text.find(normalized_term)
@@ -107,7 +108,7 @@ def find_term_warnings(plan: Plan, episode_id: str, script: Script) -> list[str]
     """Taught terms the narration never says, and unfamiliar terms it says that no episode up to this one teaches."""
     episode = plan.find_episode(episode_id)
     episodes_so_far = plan.episodes[:plan.episodes.index(episode) + 1]
-    taught_terms_so_far = {_normalize_term_text(term) for episode_so_far in episodes_so_far
+    taught_terms_so_far = {normalize_term_text(term) for episode_so_far in episodes_so_far
                            for term in episode_so_far.taught_terms}
     beats = script.list_beats()
     warnings = []
@@ -116,7 +117,7 @@ def find_term_warnings(plan: Plan, episode_id: str, script: Script) -> list[str]
             warnings.append(f"taught term {term!r} never appears in the narration; teach it, or update the plan's "
                             "taught_terms if the episode calls it something else")
     for term in plan.audience.unfamiliar_terms:
-        if _normalize_term_text(term) in taught_terms_so_far:
+        if normalize_term_text(term) in taught_terms_so_far:
             continue
         first_beat = next((beat for beat in beats if _check_does_text_use_term(beat.narration_text, term)), None)
         if first_beat is not None:

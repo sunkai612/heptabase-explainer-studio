@@ -20,7 +20,7 @@ from .paths import Series
 from .plan import load_plan
 from .schemas.audience_review import ScriptReviews, ScriptRound
 from .schemas.script import Script
-from .script import load_script
+from .script import load_script, normalize_term_text
 
 # A scene lost this many times is written a different way before the next read: another wording will not help.
 REWRITE_AFTER_LOST_COUNT = 2
@@ -159,10 +159,30 @@ def _format_terms(terms: list[str]) -> str:
     return ", ".join(terms) if terms else "(none listed)"
 
 
-def _format_viewer_section(plan) -> str:
+def _list_terms_taught_before(plan, episode_id: str) -> list[str]:
+    terms = []
+    for earlier_episode in plan.episodes:
+        if earlier_episode.id == episode_id:
+            break
+        terms += [term for term in earlier_episode.taught_terms if term not in terms]
+    return terms
+
+
+def _format_viewer_section(plan, episode_id: str) -> str:
+    """Who the reviewer plays, with closed lists of the words they know from earlier episodes and the unfamiliar words
+    they do not know yet, so the reviewer does not have to guess them from the description."""
     audience = plan.audience
+    known_terms = _list_terms_taught_before(plan, episode_id)
+    normalized_known_terms = {normalize_term_text(term) for term in known_terms}
+    unknown_terms = [term for term in audience.unfamiliar_terms
+                     if normalize_term_text(term) not in normalized_known_terms]
     lines = ["## Who you are", "", audience.description.strip(), "",
-             f"Words you do not know yet: {_format_terms(audience.unfamiliar_terms)}"]
+             f"Words you do not know yet: {_format_terms(unknown_terms)}"]
+    if known_terms:
+        lines.append(f"Words you learned in earlier episodes: {_format_terms(known_terms)}")
+    if unknown_terms:
+        lines += ["", ("Treat each word you do not know yet as unknown until a beat explains it, whatever you know "
+                       "of it yourself.")]
     if audience.misconceptions:
         lines += ["", "What you may believe going in:"]
         lines += [f"- {misconception.belief.strip()}" for misconception in audience.misconceptions]
@@ -213,6 +233,9 @@ reviewer_summary:
   question: "<the question this episode answers, in one sentence, as you understood it>"
   takeaway: "<what you take away from it, in one sentence>"
   explained_terms: ["<a term the scenes explained clearly enough for you>", ...]
+  unfamiliar_term_explanations:
+    - term: "<a word you do not know yet that the scenes you read use>"
+      beat_id: <the beat id that first explains it in plain words; null if none does>
   lost_beat_id: <the first beat id after which you were holding too many things or no longer knew why you were being told \
 this; null if nowhere>
   most_engaging_beat_id: <the beat id that made you most want to keep watching; null if none>
@@ -252,7 +275,7 @@ def prepare_audience_review_prompt(series: Series, episode_id: str,
          "they are."),
         ("Read only this file. Do not open any other file (no plan, notes, code or earlier reviews) and do not "
          "search the web. Do not rewrite the script and do not score it."),
-        _format_viewer_section(plan),
+        _format_viewer_section(plan, episode_id),
         _format_earlier_episodes_section(plan, episode_id),
         _format_this_episode_section(episode),
         "## The script\n\nEach beat is one line of narration, which you hear, and the picture on screen at the same "
@@ -270,6 +293,8 @@ def prepare_audience_review_prompt(series: Series, episode_id: str,
         "problem of type 1 or 2 that the reasoning depends on.\n"
         "- `wrong`: it is inaccurate or overclaimed (type 6).\n"
         "- `minor`: anything else.\n\n"
+        "List under `unfamiliar_term_explanations` every word you do not know yet that the scenes you read use; if "
+        "they use none, write `unfamiliar_term_explanations: []`.\n\n"
         "At most 15 findings, most serious first. Use scene and beat ids exactly as written above. Put every "
         "sentence in double quotes. If you found nothing, write `findings: []`. Under 800 words in all.",
     ]

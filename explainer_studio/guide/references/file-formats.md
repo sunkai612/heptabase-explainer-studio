@@ -260,6 +260,9 @@ rounds:
       question: How does the cell use the proton difference across its membrane?
       takeaway: The cell runs a motor on the proton difference.
       explained_terms: [cell membrane, proton]
+      unfamiliar_term_explanations:   # the unfamiliar terms the scenes use that the viewer does not know yet
+        - term: proton
+          beat_id: dam_intro          # the beat that first explains it; null when none does
       lost_beat_id: hole_reveal       # null when never lost
       most_engaging_beat_id: dam_intro
     findings:
@@ -288,8 +291,16 @@ rounds:
 | `question` | text | yes |
 | `takeaway` | text | yes |
 | `explained_terms` | list of text | no |
+| `unfamiliar_term_explanations` | list of UnfamiliarTermExplanation | no |
 | `lost_beat_id` | text or null | no |
 | `most_engaging_beat_id` | text or null | no |
+
+**UnfamiliarTermExplanation**
+
+| Field | Type | Required |
+|---|---|---|
+| `term` | text | yes |
+| `beat_id` | text or null | no |
 
 **ScriptFinding**
 

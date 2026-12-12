@@ -296,9 +296,10 @@ The reviewer goes through the episode as this viewer and lists problems beat by 
 `minor`: words used before they are explained, skipped causal steps, misconceptions from the audience description left
 unhandled, sentences that distract or cannot be followed by ear, claims stronger than the evidence, and the rest of the
 list its prompt carries. After the whole episode it also sums up (`reviewer_summary`): the question the episode answers,
-what it takes away, which terms were explained, where it first got lost (the main line), and the line that most made it
-want to keep watching (`most_engaging_beat_id`). Keep that line when fixing; cut elsewhere. Compare the summary with the plan's
-`question`, `takeaway` and `taught_terms`; a mismatch is a finding too.
+what it takes away, which terms were explained, the beat that first explains each unfamiliar term it was told it does
+not know yet, where it first got lost (the main line), and the line that most made it want to keep watching
+(`most_engaging_beat_id`). Keep that line when fixing; cut elsewhere. Compare the summary with the plan's `question`,
+`takeaway` and `taught_terms`; a mismatch, or an unfamiliar term no beat explains, is a finding too.
 
 **Fix by cutting and reordering first, not only by adding.**
 

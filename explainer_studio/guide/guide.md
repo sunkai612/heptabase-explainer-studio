@@ -143,7 +143,8 @@ the script, finds where the viewer would get lost:
 2. Start the audience reviewer as a fresh subagent (in Claude Code, the Agent tool) and give it only that path. Do not
    paste the prompt or add other files: the reviewer must see only what the viewer sees.
 3. Append the header and the reviewer's reply to `audience-reviews/script.yaml`. Compare its `reviewer_summary` with
-   the plan's question, takeaway and taught terms; add a finding for any mismatch.
+   the plan's question, takeaway and taught terms; add a finding for any mismatch, and for an unfamiliar term no beat
+   explains.
 4. Fix, then give each finding a `resolution` (`fixed`, or `kept` with a reason). Rules for fixing are in
    `references/teaching/rules.md` (audience review section): cut and reorder before adding; a lost step gets its own
    beat; a `minor` problem is fixed only by deleting or moving words already in the script.

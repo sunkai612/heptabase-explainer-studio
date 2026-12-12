@@ -14,6 +14,11 @@ in [UPGRADING.md](UPGRADING.md).
 - `script validate` warns when the narration never says one of the episode's `taught_terms`, or says one of the
   audience's `unfamiliar_terms` that no episode up to this one teaches.
 
+### Changed
+
+- The script audience review prompt lists the words the viewer learned in earlier episodes and the unfamiliar words
+  they do not know yet, and the reviewer names the beat that first explains each one (`unfamiliar_term_explanations`).
+
 ## [1.3.0] - 2026-10-22
 
 ### Added

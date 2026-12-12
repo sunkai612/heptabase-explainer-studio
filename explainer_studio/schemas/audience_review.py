@@ -28,10 +28,16 @@ class ScriptFinding(StrictModel):
     resolution: FindingResolution | None = None
 
 
+class UnfamiliarTermExplanation(StrictModel):
+    term: str
+    beat_id: str | None = None  # the beat that first explains the term; null: no beat does
+
+
 class ReviewerSummary(StrictModel):
     question: str
     takeaway: str
     explained_terms: list[str] = []
+    unfamiliar_term_explanations: list[UnfamiliarTermExplanation] = []
     lost_beat_id: str | None = None
     most_engaging_beat_id: str | None = None
 

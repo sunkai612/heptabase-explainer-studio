@@ -33,6 +33,23 @@ def test_script_prompt_gives_the_reviewer_the_viewer_and_the_series_so_far_but_n
     assert header == "rounds:\n  - scene_ids: [tip_to_tail]"
 
 
+def test_script_prompt_lists_the_words_the_viewer_knows_and_does_not_know_yet(tmp_path: Path) -> None:
+    series = create_series(tmp_path / "series", should_render=False)
+    series.plan_file_path.write_text(series.plan_file_path.read_text(encoding="utf-8").replace(
+        "taught_terms: [向量加法, 首尾相接]", "taught_terms: [向量, 首尾相接]"), encoding="utf-8")
+    episode_paths = series.get_episode_paths("ep02")
+    episode_paths.root_dir_path.mkdir(parents=True)
+    episode_paths.script_file_path.write_text(yaml.safe_dump(SCRIPT, allow_unicode=True), encoding="utf-8")
+
+    first_prompt = prepare_audience_review_prompt(series, "ep01")[0].read_text(encoding="utf-8")
+    second_prompt = prepare_audience_review_prompt(series, "ep02")[0].read_text(encoding="utf-8")
+
+    assert "Words you do not know yet: 向量, 線性變換\n" in first_prompt
+    assert "Words you learned in earlier episodes" not in first_prompt
+    assert "Words you do not know yet: 線性變換\nWords you learned in earlier episodes: 向量, 首尾相接\n" in second_prompt
+    assert "unfamiliar_term_explanations:\n    - term:" in second_prompt  # where each unknown word is first explained
+
+
 def test_script_prompt_refuses_an_unknown_scene(tmp_path: Path) -> None:
     series = create_series(tmp_path / "series", should_render=False)
     with pytest.raises(StudioError, match="no scene"):
