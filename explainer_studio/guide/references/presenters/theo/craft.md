@@ -184,6 +184,11 @@ Related devices:
 - **Physical evidence:** the Millennium Bridge, calcite, the helical antenna: "And this really happens."
 - **Analogy with a familiar abstraction:** "An average is to a list of numbers as a centre of mass is to a set of
   weights."
+- **Bridging analogies, when the target fights a strong intuition:** when the viewer would refuse the target outright
+  ("a table cannot push up on a book"), and letting the intuition fail directly would only be refused too, start from
+  an anchor case they already accept (a hand pressing down on a spring pushes back) and walk a chain of in-between
+  cases, each one step from the last (a book on foam, on a thin bendy plank), to the target. Say where the chain's last
+  step stops being like the anchor. An option, not a default: use it only for such an intuition (Clement 1993).
 
 ### VIII. Closing
 
