@@ -81,7 +81,10 @@ expected, not a second way.
    viewer and does not count. Research: a wrong guess before the answer helps learning (Kornell et al. 2009; Richland
    et al. 2009).
    Before the reason for the episode's hardest step, ask the viewer "why?" and pause, so they try to explain it
-   themselves before hearing it. Once or twice an episode at most. Research: prompting learners to explain helps, and a
+   themselves before hearing it. Once or twice an episode at most, and it counts among the episode's questions to the
+   viewer ([guess beats](#guess-beats): usually zero to two), so it takes a guess's place rather than adding one. Pause
+   3 to 4 seconds (`pause_duration_seconds: 3.5`), longer than after a guess, since explaining takes longer than
+   choosing; the length is a design judgment, not tested. Research: prompting learners to explain helps, and a
    "why?" question more than an instruction to explain (Bisra et al. 2018); adding such prompts to worked examples made
    them help less (Barbieri et al. 2023).
 6. **One core idea carries one video.** Its most common form is an aha moment (the view shifts and the pieces fall into
