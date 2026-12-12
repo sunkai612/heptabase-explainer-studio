@@ -121,7 +121,8 @@ Grouped by what they do.
 24. **Wink at the jargon:** "Despite the grand name, it's a weighted average"; "Economists call this elasticity, a
     stretchy word for a simple ratio."
 25. **The just-in-time vocabulary aside:** add a term only when it is needed (amplitude, angular frequency), instead of
-    a big block of "prerequisites" at the start.
+    a big block of "prerequisites" at the start. The one exception is the pretraining beat for a mechanism or system
+    episode's parts ([teaching/rules.md](../../teaching/rules.md#principles-every-presenter-follows), principle 8).
 
 ### IV. Pacing
 
