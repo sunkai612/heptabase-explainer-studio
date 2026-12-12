@@ -47,7 +47,9 @@ their playbooks), and their question types, derived from their way, each with a 
 
 **A playbook** covers only what belongs to that one question type: the question it answers, how it meets the
 must-haves, what sources to use it for, how it differs from other presenters' playbooks for the same question type,
-the skeleton, the short version, the quality bar and the self-check.
+the skeleton, the short version, the quality bar and the self-check. It may also have an advanced viewer section: what
+to leave out and how coarse the steps get when the audience description says the viewer already knows most of the
+ground, keeping the must-haves.
 
 How many episodes there are and what each answers is not the presenter's decision: the plan decides it, from the viewer
 and the sources ([teaching/plan.md](../teaching/plan.md#planning-how-many-episodes-each-answering-what)).

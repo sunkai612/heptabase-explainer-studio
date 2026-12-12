@@ -62,6 +62,21 @@ How to build the toy, the beat of a run, laying it out and stepping down, honest
 The example and the different situation are each done only once; only one common mistake; "back to the real thing"
 shrinks to one side-by-side picture, but can never be cut.
 
+## Advanced viewer
+
+Use this with either skeleton when the audience description says the viewer already knows most of the ground: they
+have done procedures like this one or know the tool, and the description says what can go fast. The steps a novice
+needs cost this viewer time and can even hinder them (Kalyuga et al. 2003); the symptom is "I already knew this".
+
+**Leave out:** acting out the usual pain (one sentence is enough); the basics the description says they know (what a
+loop is, where a menu is).
+**Coarser steps:** steps the viewer already does without thinking run as one beat, their values still beside them and
+their judgment in one sentence; one beat per step only where the step is new to them. The second run moves fast through
+the steps that go as before and slows at the one that differs.
+**Keep:** the must-haves: one complete run from blank to running, every step's judgment said, a second run in a
+different situation with the pause before the step easiest to get wrong, and the common mistakes, chosen from those
+someone with experience still makes. Back to the real thing, and the step card.
+
 ## Quality bar
 
 After watching, given an input not done in the video, the viewer can say:
