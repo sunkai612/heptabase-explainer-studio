@@ -19,7 +19,7 @@ section, figure, file and line). A beat's `citation` points at the same passage.
 
 - A claim with no passage is cut, or said as the presenter's own reading ("one reading is", "probably").
 - A claim that needs an expert you cannot reach is said with its doubt, and recorded as a gap with
-  `explainer-studio gap add --kind other --episode <episode>`.
+  `explainer-studio gap add --kind other --episode <episode> --need "..." --workaround "..."`.
 
 ## Kinds
 
