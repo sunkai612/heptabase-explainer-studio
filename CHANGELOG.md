@@ -25,6 +25,8 @@ in [UPGRADING.md](UPGRADING.md).
   different directions the agent follows the one with research behind it.
 - An episode keeps one presenter's world, voice and spine objects throughout, and that presenter may still let the
   viewer guess, judge or watch something run before explaining it.
+- The question types reference notes that the conceptual change question type is the history of an idea, not the
+  learning-science term for a viewer's own change of mind.
 
 ## [1.3.0] - 2026-10-22
 

@@ -114,7 +114,8 @@ order (`ep01`, `ep02` …). An episode has a script once written and a video onc
 
 **question type**: The kind of question an episode answers, one of nine: mechanism, proof, concept, system, procedure,
 narrative, conceptual change, argument and perspectives. It decides what the episode must contain and what the viewer
-can do afterwards.
+can do afterwards. Conceptual change here is the history of an idea, not the learning-science term for a learner's own
+change of mind (Posner et al. 1982).
 
 **presenter**: A way of explaining, written as a teacher with a character (Theo, Clio …): a craft, a style and its
 playbooks. Each episode has one; it is not the voice.

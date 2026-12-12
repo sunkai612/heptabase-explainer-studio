@@ -39,6 +39,10 @@ The must-haves are also a checklist. The script audience review and your self-ch
 whether the episode met them. Whoever presents the episode, they must be there. When a concept episode's goal is use,
 use the table in the next section instead.
 
+Conceptual change here is the history of an idea: how people came to think this way. It is not the learning-science
+term of the same name (Posner et al. 1982), which means a learner's own change of mind; changing the viewer's own
+wrong idea is principle 2 of [teaching/rules.md](rules.md#principles-every-presenter-follows), in every question type.
+
 ## Concept, the other goal: use
 
 When the sources hand the reader a thinking tool to take out again and again (a framework or a model: disruptive
