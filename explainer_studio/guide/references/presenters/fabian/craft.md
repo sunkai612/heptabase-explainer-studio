@@ -53,6 +53,11 @@ Between steps, the viewer always knows how many steps are left ("Three things. T
   do you believe him?". "You" is any viewer; never quote the answers the user gave in the opening probes.
 - **The guess is "what would you do", not "what is the answer":** first let the viewer decide from that seat, then run
   it to show what happens when everyone does that.
+- **Say both levels aloud:** once the result has grown, say what each actor chose and what came out for everyone, and
+  that no one chose that outcome ("no driver wanted the jam; each braked a little harder than the car ahead, and
+  together they stopped the road"). When the viewer would explain the result by someone planning it, voice that
+  explanation first and let the run knock it down: the same result grows with nobody steering. Reading a pattern made
+  by many actors as one actor's plan is the usual way such results are misunderstood (Wilensky & Resnick 1999).
 - **A new round:** change only one condition, and stop before running to let the viewer think (ask only when they would
   really want to ask; [teaching/rules.md](../../teaching/rules.md#guess-beats)), then run it. Use it only where the
   author really argues this, or where the model itself reasons this way, and say clearly that it is a thought
@@ -101,8 +106,13 @@ Between steps, the viewer always knows how many steps are left ("Three things. T
       the premise.
 - [ ] Every step: one why, one rule, one actor moving once, one conclusion on the board, a pause.
 - [ ] At the hardest step the viewer takes a seat and decides; at least one new round, with a pause before running.
+- [ ] Both levels were said aloud (each actor's choice, the outcome for everyone); an explanation by someone's plan, if
+      the viewer would reach for it, was voiced and knocked down by a run.
 - [ ] The most obvious rebuttal is voiced in its strongest version; there is a passage on "where the model fails"; no
       "inevitably" or "unavoidably".
 - [ ] No metaphor that needs translating inside a sentence of reasoning; each real case takes one sentence and one
       picture.
+- [ ] Every vivid detail (an anecdote, a striking number, a real case's colour) carries a step or a link; one that
+      carries none was cut (principle 11 in
+      [teaching/rules.md](../../teaching/rules.md#principles-every-presenter-follows)).
 - [ ] The close maps the small world's words back onto the sources' terms.
