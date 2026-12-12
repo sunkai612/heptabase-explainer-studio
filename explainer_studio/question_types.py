@@ -26,8 +26,10 @@ QUESTION_TYPE_BY_NAME_MAP: dict[str, QuestionType] = {
         QuestionType(
             "mechanism", "Mechanism", "Why does this happen? How does it work?",
             "Explain the causal chain in their own words and predict what changes when one condition changes.",
-            "Every link of the causal chain is visible, with no skipped link; at least once the viewer predicts "
-            "what happens when one condition changes."),
+            "Every link of the causal chain is visible, with no skipped link, including links that loop back; when "
+            "the outcome is one no part intends, both levels are shown: what each part does, and the pattern they "
+            "make together; at least once the viewer predicts what happens when one condition changes, or reasons "
+            "back from a symptom to the condition that changed."),
         QuestionType(
             "proof", "Proof", "Why must this be true?",
             "State the key idea of the proof and follow each step, confirming that it holds.",
