@@ -12,7 +12,7 @@ Three things, each answering one question:
 
 | | What it is | Answers | Where it lives |
 |---|---|---|---|
-| **Question type** | What the viewer can do after the episode. It does not depend on who teaches it; there are ten, shared by every presenter | What this episode must achieve | [teaching/question-types.md](../teaching/question-types.md) |
+| **Question type** | What the viewer can do after the episode. It does not depend on who teaches it; there are eleven, shared by every presenter | What this episode must achieve | [teaching/question-types.md](../teaching/question-types.md) |
 | **Presenter** | A way of making people understand: the path the viewer takes from not understanding to understanding. Whatever question type the presenter answers, the path is the same | By what way this episode makes people understand | `presenters/<name>/`: `presenter.md`, the script craft `craft.md`, the style `style.md` |
 | **Playbook** | A presenter's skeleton for answering one question type in their own way: how an episode runs from opening to close, and how it meets that question type's must-haves | How they tell this question type | `presenters/<name>/question-types/<question type id>.md` |
 
