@@ -66,7 +66,8 @@ QUESTION_TYPE_BY_NAME_MAP: dict[str, QuestionType] = {
             "State the claim, the strongest evidence and the strongest objection, and judge its credibility "
             "themselves.",
             "The claim says clearly what it does and does not assert; each piece of evidence says what it "
-            "supports; the strongest objection is presented; what is still unknown is said."),
+            "supports and why it counts as support; the strongest objection is presented; what is still unknown is "
+            "said."),
         QuestionType(
             "perspectives", "Perspectives", "On an open question, what are the views, and what does each rest on?",
             "State the strongest version of each position and its cost, and know where they stand and why.",
