@@ -27,6 +27,8 @@ in [UPGRADING.md](UPGRADING.md).
   viewer guess, judge or watch something run before explaining it.
 - The question types reference notes that the conceptual change question type is the history of an idea, not the
   learning-science term for a viewer's own change of mind.
+- Each episode's `design.md` has a claim table: every factual claim the script makes beside the source passage it
+  rests on. A claim with no source is cut or hedged; one only an expert could settle is recorded as a gap.
 
 ## [1.3.0] - 2026-10-22
 

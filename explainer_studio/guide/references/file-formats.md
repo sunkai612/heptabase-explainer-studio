@@ -212,7 +212,9 @@ Free-form thinking for one episode; no program reads it and the audience reviewe
 the opening question; the aha moment; the central image; the takeaway's aspects (when it applies, what it is
 mistaken for, its limits); the promises you make and where you keep them; where each unfamiliar term is taught and
 how; where each misconception is handled and how; a transfer check (a case the video does not show: can the viewer
-reason about it?); your self-check against the question type's must-haves and the presenter's playbook.
+reason about it?); the claim table (each factual claim the script makes, with the source passage it rests on:
+[sources/README.md](sources/README.md#claims-and-their-sources)); your self-check against the question type's
+must-haves and the presenter's playbook.
 
 ## research
 

@@ -130,7 +130,8 @@ question type), the subject reference if one exists (`references/subjects/<subje
 (`references/languages/<language>.md`). Think the episode through in `design.md` (free form): the opening question,
 the aha moment, the central image, the takeaway's aspects (when it applies, what it is mistaken for, its limits), the
 promises you make and where you keep them, where each unfamiliar term is taught, where each misconception is
-handled, a transfer check on a case the video does not show, and your self-check. Then write `script.yaml`: scenes
+handled, a transfer check on a case the video does not show, the claim table (each factual claim with the source
+passage it rests on: `references/sources/README.md`), and your self-check. Then write `script.yaml`: scenes
 with a purpose, beats with narration text, a visual description, and optional `pause_duration_seconds`, `citation`
 and `spoken_text_override`. Every number, derivation, quotation and code behavior is checked against the sources. Run
 `explainer-studio script validate <episode>` and handle its warnings.
