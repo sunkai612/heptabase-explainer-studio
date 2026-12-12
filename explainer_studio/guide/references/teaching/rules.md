@@ -80,6 +80,10 @@ expected, not a second way.
    that tests them like a student, and over time it annoys them. A rhetorical "you might think..." speaks for the
    viewer and does not count. Research: a wrong guess before the answer helps learning (Kornell et al. 2009; Richland
    et al. 2009).
+   Before the reason for the episode's hardest step, ask the viewer "why?" and pause, so they try to explain it
+   themselves before hearing it. Once or twice an episode at most. Research: prompting learners to explain helps, and a
+   "why?" question more than an instruction to explain (Bisra et al. 2018); adding such prompts to worked examples made
+   them help less (Barbieri et al. 2023).
 6. **One core idea carries one video.** Its most common form is an aha moment (the view shifts and the pieces fall into
    place by themselves). It can also be a tool to take away (a name, a picture and a sentence), a sharpened question,
    or a new way of seeing. If you cannot find one, do not start. The playbook decides which form. Author practice.
