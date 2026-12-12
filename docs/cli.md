@@ -208,10 +208,11 @@ to the series folder.
 ### `explainer-studio feedback`
 
 ```text
-explainer-studio feedback add|resolve|share
+explainer-studio feedback add|resolve|share|show-review-recall
 ```
 
-Record comments on a delivered episode, resolve them, and share feedback with the team.
+Record comments on a delivered episode, resolve them, see what the script audience review caught, and share feedback
+with the team.
 
 #### `explainer-studio feedback add`
 
@@ -247,6 +248,21 @@ Send the episode's feedback bundle when it has comments, resolutions, survey ans
 the user's agreement.
 
 - `--dry-run`: Print what would be sent, without sending.
+- `--series PATH`: The series folder (default: found by walking up from the current folder).
+
+#### `explainer-studio feedback show-review-recall`
+
+```text
+explainer-studio feedback show-review-recall [EPISODE] [--series PATH]
+```
+
+Show how many teaching comments about a moment the script audience review had flagged before narration, on the comment's
+beat or the two before it, and the line said at each one it missed. Without EPISODE, every delivered episode and the
+series in all.
+
+Each comment is matched against the review its delivery kept, so rounds read while fixing it do not count. A comment
+counts once it is resolved as teaching. Nothing is stored.
+
 - `--series PATH`: The series folder (default: found by walking up from the current folder).
 
 ### `explainer-studio gap`

@@ -238,5 +238,9 @@ The cost report is worked out when asked (`cost show`; in dev mode, `deliver` an
 never stored. It reads the harness's transcripts of the conversations that made something in the series, assigns each
 model call to a step by the command it ran or the file it touched, and counts paid narration from `spending.jsonl`.
 Reading the transcripts uses only commands, file paths, times, model settings and token counts; the report itself
-keeps times, steps, model settings and token counts, never what was said. What dev mode adds is in the
+keeps times, steps, model settings and token counts, never what was said.
+
+Review recall (`feedback show-review-recall`) is worked out the same way, when asked and never stored: it matches the
+episode's teaching comments about a moment with the script audience review each delivery kept, to see whether the
+review finds where real viewers get stuck. What dev mode adds is in the
 [glossary](glossary.md#observation).

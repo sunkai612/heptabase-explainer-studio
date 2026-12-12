@@ -24,6 +24,10 @@ The default is to respond, not to change the video.
   and what you did>"`. The note says why, for example "this line was badly written: two unfamiliar names in one
   sentence".
 
+When the user asks how well the script audience review caught where they got stuck, run
+`explainer-studio feedback show-review-recall [<episode>]`. It counts only comments resolved as `teaching`, so resolve
+first. For a missed comment, the resolution note can say what the reviewer could not have seen in the script.
+
 ## Changing the video
 
 Edit the script or scenes, then run what the change needs: script audience review for changed scenes, `narrate`,

@@ -6,6 +6,12 @@ in [UPGRADING.md](UPGRADING.md).
 
 ## [Unreleased]
 
+### Added
+
+- `feedback show-review-recall` shows how many of the moments a viewer got stuck the script audience review had
+  flagged before narration, and the line said at each one it missed. A delivery record now keeps the audience review
+  it was made with, so later rounds do not count.
+
 ## [1.3.0] - 2026-10-22
 
 ### Added

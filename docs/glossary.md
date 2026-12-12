@@ -242,11 +242,19 @@ flowchart LR
   cost_report --> feedback_bundle[feedback bundle]
   gap --> feedback_bundle
   cost_report -->|cost show, when asked| user([user])
+  feedback --> review_recall[review recall]
+  audience_review[audience review] --> review_recall
 ```
 
 **cost report**: What making a series took: every model call of the agent and its subagents and every paid narration
 call, each counted in a step, with each step's working time. It is worked out from the harness's transcripts when
 asked, never stored, and records the agent's usage, not dollars, and the narration's estimated cost (`cost show`).
+
+**review recall**: Of the teaching comments about a moment, how many the script audience review had flagged before
+narration, on the comment's beat or the two before it. Each comment is matched against the review its delivery kept
+(`delivery-records/<delivery>/script-audience-reviews.yaml`), so rounds read while fixing it do not count. Worked out
+when asked, never stored (`feedback show-review-recall`). It tells whether the audience review finds where real
+viewers get stuck.
 
 **spending**: The record of every paid call; today, narration. The budget gate adds it up (`spending.jsonl`).
 

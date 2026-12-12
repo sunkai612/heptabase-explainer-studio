@@ -12,7 +12,8 @@ from .common import add_series_option, open_series, parse_time_seconds, print_re
 
 @click.group()
 def feedback() -> None:
-    """Record comments on a delivered episode, resolve them, and share feedback with the team."""
+    """Record comments on a delivered episode, resolve them, see what the script audience review caught, and share
+    feedback with the team."""
 
 
 @feedback.command("add")
@@ -61,6 +62,37 @@ def resolve(episode_id: str, comment_id: str, note: str, category: str, series_p
 
     comment = record_comment_resolution(open_series(series_path), episode_id, comment_id, category, note)
     print_result(f"resolved {comment.id} as {category}; the page now shows it collapsed")
+
+
+@feedback.command("show-review-recall")
+@click.argument("episode_id", metavar="EPISODE", required=False)
+@add_series_option
+def show_review_recall(episode_id: str | None, series_path: Path | None) -> None:
+    """Show how many teaching comments about a moment the script audience review had flagged before narration, on the
+    comment's beat or the two before it, and the line said at each one it missed. Without EPISODE, every delivered
+    episode and the series in all.
+
+    Each comment is matched against the review its delivery kept, so rounds read while fixing it do not count. A
+    comment counts once it is resolved as teaching. Nothing is stored."""
+    from ..deliver import list_delivered_episodes
+    from ..paths import parse_episode_number
+    from ..review_recall import compute_review_recall, format_review_recall
+
+    series = open_series(series_path)
+    if episode_id is not None:
+        parse_episode_number(episode_id)
+        episode_ids = [episode_id]
+    else:
+        episode_ids = [episode["id"] for episode in list_delivered_episodes(series)]
+    review_recalls = [compute_review_recall(series, episode_id) for episode_id in episode_ids]
+    for review_recall in review_recalls:
+        for line in format_review_recall(review_recall):
+            print_result(line)
+    if episode_id is None:
+        comment_count = sum(len(review_recall.recalled_comments) for review_recall in review_recalls)
+        flagged_comment_count = sum(review_recall.flagged_comment_count for review_recall in review_recalls)
+        print_result(f"series: the script audience review flagged {flagged_comment_count} of {comment_count} teaching "
+                     f"comment(s) about a moment, in {len(review_recalls)} delivered episode(s)")
 
 
 @feedback.command("share")

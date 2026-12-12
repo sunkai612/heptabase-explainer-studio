@@ -113,11 +113,12 @@ def _build_timeline(script: dict) -> dict:
 
 
 def write_delivery_record(series: Series, delivered_at: datetime, script: dict = SCRIPT,
-                          episode_id: str = "ep01") -> Path:
-    """A delivery record as deliver keeps it, without a render or a video at the series root."""
+                          episode_id: str = "ep01", script_reviews: dict | None = None) -> Path:
+    """A delivery record as deliver keeps it, without a render or a video at the series root; with `script_reviews`,
+    also the script audience review it kept."""
     import yaml
 
-    from explainer_studio.deliver import format_delivery_record_dir_name
+    from explainer_studio.deliver import DELIVERED_SCRIPT_REVIEWS_FILE_NAME, format_delivery_record_dir_name
 
     delivery_records_dir_path = series.get_episode_paths(episode_id).delivery_records_dir_path
     record_dir_path = delivery_records_dir_path / format_delivery_record_dir_name(delivered_at)
@@ -131,6 +132,9 @@ def write_delivery_record(series: Series, delivered_at: datetime, script: dict =
         "files": {"video_file_name": "01-v.mp4", "cover_file_name": "01-v.png",
                   "subtitles": [{"language_code": "zh-TW", "file_name": "01-v.zh-TW.srt"}]}}),
         encoding="utf-8")
+    if script_reviews is not None:
+        (record_dir_path / DELIVERED_SCRIPT_REVIEWS_FILE_NAME).write_text(
+            yaml.safe_dump(script_reviews, allow_unicode=True, sort_keys=False), encoding="utf-8")
     return record_dir_path
 
 
