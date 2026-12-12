@@ -19,6 +19,11 @@ in [UPGRADING.md](UPGRADING.md).
 - The script audience review prompt lists the words the viewer learned in earlier episodes and the unfamiliar words
   they do not know yet, and the reviewer names the beat that first explains each one (`unfamiliar_term_explanations`).
 
+### Changed
+
+- The shared teaching principles name the research behind them or are marked author practice, and when two pull in
+  different directions the agent follows the one with research behind it.
+
 ## [1.3.0] - 2026-10-22
 
 ### Added

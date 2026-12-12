@@ -125,8 +125,11 @@ mistake is thinking wrong or only shows when run), and conceptual change asks an
 presenters reference gives each question type's rule.
 
 When two shapes both make sense, the presenter probe decides: early on, the agent shows the user a passage in each
-candidate's way and asks which they would rather keep listening to. When candidates fit equally, the one who can present
-the most episodes is chosen, so the series keeps one voice, visual style and set of characters.
+candidate's way and asks which they would rather keep listening to. It finds the way the viewer is most willing to keep
+listening to, which keeps them watching a series they can leave at any time, not the way they learn best: what
+learners prefer is a poor guide to what teaches them (Pashler et al. 2008; Deslauriers et al. 2019). When candidates
+fit equally, the one who can present the most episodes is chosen, so the series keeps one voice, visual style and set
+of characters.
 
 ## The presenters today
 
@@ -154,7 +157,8 @@ Their playbooks, by question type, each named by its title:
 
 Each empty cell is a question type whose must-haves conflict with that presenter's way, listed as "not a fit" in their
 `presenter.md`. For example, a mechanism's answer must still hold with names, years and chance removed, and Clio's
-answers depend on exactly those. Each presenter's full description and models are in the
+answers depend on exactly those. Each "not a fit" is a design judgment from the way and the must-haves, not a tested
+result. Each presenter's full description and models are in the
 [presenters reference](../explainer_studio/guide/references/presenters/README.md#each-presenter-side-by-side), and the
 reasons for each playbook and each "not a fit" in their own `presenter.md`.
 

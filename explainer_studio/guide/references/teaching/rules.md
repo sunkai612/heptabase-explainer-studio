@@ -47,36 +47,43 @@ Two rules are not fully checked by a program. You follow them:
 
 ## Principles every presenter follows
 
-Basis: about 80 teaching examples across subjects and audiences, and research on learning. Tone, pace, how much
+Basis: about 80 teaching examples across subjects and audiences, and research on learning. A principle that rests on
+research names it; one marked author practice rests on the examples alone. When two principles pull in different
+directions, the one with research behind it wins. Tone, pace, how much
 humour, length, the form of the close and when to name things belong to the presenter's style and playbook, and the
 presenter decides them. **A presenter uses one style; never average different teachers' ways together.**
 
 1. **Aim at this viewer's starting point.** Whether something is easy to teach is not absolute. The same explanation
    is just right for one person and too fast or too slow for another. Example: a tensor lecture with no animation,
    spoken very slowly, was the only one online that physics students "who thought they understood vectors" could
-   follow. Every judgment rests on the audience description ([teaching/audience.md](audience.md)).
+   follow. Every judgment rests on the audience description ([teaching/audience.md](audience.md)). Research: what helps
+   a novice can hinder someone who knows more (Kalyuga et al. 2003).
 2. **Start from the model already in the viewer's head, including what is wrong in it.** Say how they probably think
    now (usually reasonably), let it fail on a concrete case, then give the new one. If you only make the correct
-   version clear, the viewer finds it "very clear" and learns nothing. Physics education research: stating and
-   overturning students' wrong ideas works far better than a clear explanation. When the viewer has no wrong idea, only
-   an incomplete one, organize and respect their intuitions, then let them collide.
+   version clear, the viewer finds it "very clear" and learns nothing. Research: physics videos that state and overturn
+   students' wrong ideas taught more than a clear explanation (Muller et al. 2008), and so do refutation texts (a
+   meta-analysis, Schroeder & Kucera 2022). When the viewer has no wrong idea, only an incomplete one, organize and
+   respect their intuitions, then let them collide.
 3. **Make the viewer want it before giving the answer.** Every new concept needs a reason it has to appear (Grant: "a
-   reason to be there"). The question must be felt before the answer comes.
+   reason to be there"). The question must be felt before the answer comes. Research: curiosity about a gap in what one
+   knows (Loewenstein 1994; Kang et al. 2009), not yet tested on explainer videos.
 4. **Concrete before abstract, and back to concrete after.** First one concrete example (real numbers, objects,
    cases), then name it, then generalize, and finally verify on one concrete point. "The best teaching order is often
-   very different from the logical order." Never open with a definition.
+   very different from the logical order." Never open with a definition. Research: concreteness fading (Fyfe et al.
+   2014), mostly in mathematics and science; the return to the concrete is author practice.
 5. **Let the viewer think, when they really want to know.** A good question is one the viewer would come up with at
    this point: what they just saw made them curious or provoked their intuition, and the answer is not obvious at a
    glance. Then stop and let them think (guess, judge, recall), leave time, then reveal. A wrong guess itself teaches.
    Do not ask a question just to make them do something, one with an obvious answer, or one they do not care about:
    that tests them like a student, and over time it annoys them. A rhetorical "you might think..." speaks for the
-   viewer and does not count.
+   viewer and does not count. Research: a wrong guess before the answer helps learning (Kornell et al. 2009; Richland
+   et al. 2009).
 6. **One core idea carries one video.** Its most common form is an aha moment (the view shifts and the pieces fall into
    place by themselves). It can also be a tool to take away (a name, a picture and a sentence), a sharpened question,
-   or a new way of seeing. If you cannot find one, do not start. The playbook decides which form.
+   or a new way of seeing. If you cannot find one, do not start. The playbook decides which form. Author practice.
 7. **One spine object runs through an act.** Choose one concrete object that can be operated on, cut and deformed, and
    let the whole act turn around it. The subject reference defines what counts as an object (a number line in
-   mathematics, a primary text in intellectual history, a data-flow diagram in engineering).
+   mathematics, a primary text in intellectual history, a data-flow diagram in engineering). Author practice.
 8. **Name after understanding.** Terms, symbols and people's names become tools only after the viewer has grasped the
    thing, and the video says why it has that name. By default the label comes after understanding. A concept episode
    whose goal is use ([teaching/question-types.md](question-types.md)) may give the name earlier as a container, but
@@ -90,15 +97,17 @@ presenter decides them. **A presenter uses one style; never average different te
    the result look almost inevitable, which Grant calls an unsolved expository problem). In biology and medicine it is
    a chain of evidence. In history it keeps "it might not have gone this way". In literature it is close reading. In
    law and medicine it is reasoning through a case. In engineering it is one complete request flow. The subject
-   references give the details. **Do not lose the subject itself.**
+   references give the details. **Do not lose the subject itself.** Research: watching a teacher draw while explaining
+   helps transfer (Fiorella & Mayer 2016).
 10. **Hand over something to take away, and show it works elsewhere.** After digging into one case, use it at least
     once, quickly, in another situation, ideally one the viewer did not expect (one deep, several quick). A viewer who
     has seen only one case learns that case, not the idea. What they take away is the episode's
-    [takeaway card](#the-takeaway-card).
+    [takeaway card](#the-takeaway-card). Author practice.
 11. **Narration is written for the picture, the picture is made for the narration, and every element has a job.**
     Every line of narration can point at "this" on screen. Every movement and every element on screen is deliberate
     ("Every movement on the screen should be deliberate"). Jokes, anecdotes and asides too: keep one only if you can
-    say which link it makes clearer or more memorable (interesting but irrelevant details make people learn worse).
+    say which link it makes clearer or more memorable (interesting but irrelevant details make people learn worse:
+    Sundararajan & Adesope 2020).
     When a new example or piece of evidence enters, its first line says what it is there to answer. When you return to
     something from earlier, or from a previous episode, call it back with one sentence and its original picture, in or
     before the line that relies on it: a viewer who cannot follow that line does not wait for the next one to explain
@@ -107,7 +116,8 @@ presenter decides them. **A presenter uses one style; never average different te
 12. **Be honest, including about limits and stance.** Say when you simplify, say where an analogy stops working,
     discount legends, state controversies, separate the author's argument from the consensus. For every named idea,
     say **what it is not and where it fails**. When there is a value judgment, let the viewer know where the presenter
-    stands. Each field's honesty rules are in its subject reference.
+    stands. Each field's honesty rules are in its subject reference. Author practice, and a norm of accuracy rather
+    than a claim about learning: it never gives way to a principle with research behind it.
 13. **Neither completeness nor clarity is compromised; only how much goes into each episode can change.** Every key
     argument, example, person, number and quotation in this scope (the part the user chose, when they chose only a
     part) has a place on the coverage map, and the video really teaches the "complete" the user expects. Do not drop
@@ -121,7 +131,8 @@ presenter decides them. **A presenter uses one style; never average different te
     viewer's level decides how much goes into each episode, and the number of episodes follows. With no sources, only
     a topic, cover the list of learning goals the user gave instead.
 14. **Feeling you understand is not learning.** Following smoothly and finding it very clear often has nothing to do
-    with real learning, and can even be the opposite (what Grant calls the "Feynman effect"). So the self-check before
+    with real learning, and can even be the opposite (what Grant calls the "Feynman effect"; Carpenter et al. 2013;
+    Deslauriers et al. 2019). So the self-check before
     production asks whether the viewer can **use** it: answer a question the video did not directly cover, with what
     the video gave ([the transfer check](#the-transfer-check)). A comment from a viewer who got lost is a real person's
     answer.

@@ -40,7 +40,8 @@ naming, most common mistake. Then their models (whom they learned from), their s
 their playbooks), and their question types, derived from their way, each with a reason:
 
 - **Playbooks:** the question types they have a playbook for.
-- **Not a fit:** the question types whose must-haves conflict with their way.
+- **Not a fit:** the question types whose must-haves conflict with their way. This is a design judgment, not a tested
+  result.
 - A question type in neither list could be tried: their way can meet its must-haves, but there is no playbook yet,
   so an episode of it would use a [draft playbook](#draft-playbooks).
 
@@ -200,7 +201,9 @@ episode uses (the episode's `question_type`). For each episode:
 1. List the presenters with a playbook for this question type.
 2. Rank them for this episode's sources and this viewer. First the shape of the answer (the four questions and the
    precedents above, and the "use it for" of each presenter's playbook). When two shapes both make sense, decide by the
-   viewer's reaction to the tellings in the presenter probe ([teaching/audience.md](../teaching/audience.md)).
+   viewer's reaction to the tellings in the presenter probe ([teaching/audience.md](../teaching/audience.md)). It shows
+   the way they are most willing to keep listening to, not the way they learn best, so it only breaks a tie between
+   shapes that both fit.
 3. When they fit equally well, choose the one who can present the most episodes: the same presenter across a series
    keeps the voice, the visual style, the colours and the characters consistent.
 
