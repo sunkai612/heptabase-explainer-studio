@@ -57,7 +57,7 @@ Between steps, the viewer always knows how many steps are left ("Three things. T
   that no one chose that outcome ("no driver wanted the jam; each braked a little harder than the car ahead, and
   together they stopped the road"). When the viewer would explain the result by someone planning it, voice that
   explanation first and let the run knock it down: the same result grows with nobody steering. Reading a pattern made
-  by many actors as one actor's plan is the usual way such results are misunderstood (Wilensky & Resnick 1999).
+  by many actors as one actor's plan is a common way such results are misunderstood (Wilensky & Resnick 1999).
 - **A new round:** change only one condition, and stop before running to let the viewer think (ask only when they would
   really want to ask; [teaching/rules.md](../../teaching/rules.md#guess-beats)), then run it. Use it only where the
   author really argues this, or where the model itself reasons this way, and say clearly that it is a thought
