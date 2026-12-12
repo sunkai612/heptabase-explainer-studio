@@ -74,8 +74,8 @@ Remembering only the cause found in the video, or "keep trying things until it w
 
 - [ ] The symptom was seen on the real thing and reproduced by the toy before any cause was named.
 - [ ] Every candidate cause was on screen before the first test.
-- [ ] Every test said, before it ran, which cards it could cross out, with a pause for the viewer's guess; no card was
-      crossed out by narration alone.
+- [ ] Every test said, before it ran, which cards it could cross out and why it splits those left better than the
+      other tests, with a pause for the viewer's guess; no card was crossed out by narration alone.
 - [ ] One misleading symptom pointed at a wrong card, and a run cleared it.
 - [ ] The cause was confirmed by removing it and running again.
 - [ ] The close has a new symptom for which the viewer chooses the first test, revealed.
