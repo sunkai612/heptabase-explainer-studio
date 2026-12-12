@@ -15,8 +15,8 @@ from .schemas.script import Beat, Script
 # Letters before this code point (Latin, Greek, Cyrillic ...) belong to scripts that put spaces between words, so a term
 # written in them must not match inside a longer word; Chinese, Japanese and Korean terms match anywhere.
 FIRST_UNSPACED_SCRIPT_CODE_POINT = 0x2E80
-# Endings a term may take and still be the term (an English plural).
-TERM_ENDINGS = ("es", "s")
+# Endings after which an English plural adds "es" rather than "s" (class, box, buzz, match, dish).
+PLURAL_ES_AFTER_ENDINGS = ("s", "x", "z", "ch", "sh")
 # A short estimate usually means reasoning steps were squeezed into single beats.
 MIN_ESTIMATE_TO_PLAN_RATIO = 0.8
 SCENE_TRANSITION_SECONDS = 1.0
@@ -83,24 +83,39 @@ def _check_is_spaced_script_character(character: str) -> bool:
     return character.isalnum() and ord(character) < FIRST_UNSPACED_SCRIPT_CODE_POINT
 
 
+def _list_term_forms(normalized_term: str) -> list[str]:
+    """The term and, when it ends in a letter of a spaced script, its regular English plural (vector -> vectors, class
+    -> classes, probability -> probabilities), so "not" does not count as said in "notes"."""
+    if not _check_is_spaced_script_character(normalized_term[-1]):
+        return [normalized_term]
+    if len(normalized_term) > 1 and normalized_term.endswith("y") and normalized_term[-2] not in "aeiou":
+        return [normalized_term, normalized_term[:-1] + "ies"]
+    if normalized_term.endswith(PLURAL_ES_AFTER_ENDINGS):
+        return [normalized_term, normalized_term + "es"]
+    if normalized_term.endswith("o"):
+        return [normalized_term, normalized_term + "s", normalized_term + "es"]
+    return [normalized_term, normalized_term + "s"]
+
+
 def _check_does_text_use_term(text: str, term: str) -> bool:
-    """Whether `text` says `term`, ignoring case, hyphens and an English plural ending; a term in a spaced script
+    """Whether `text` says `term`, ignoring case, hyphens and a regular English plural; a term in a spaced script
     (English) matches whole words only."""
     normalized_text, normalized_term = normalize_term_text(text), normalize_term_text(term)
     if not normalized_term:
         return False
-    start = normalized_text.find(normalized_term)
-    while start >= 0:
-        end = start + len(normalized_term)
-        if _check_is_spaced_script_character(normalized_term[-1]):
-            end += next((len(ending) for ending in TERM_ENDINGS if normalized_text.startswith(ending, end)), 0)
-        is_whole_at_start = not (start > 0 and _check_is_spaced_script_character(normalized_term[0])
-                                 and _check_is_spaced_script_character(normalized_text[start - 1]))
-        is_whole_at_end = not (end < len(normalized_text) and _check_is_spaced_script_character(normalized_term[-1])
-                               and _check_is_spaced_script_character(normalized_text[end]))
-        if is_whole_at_start and is_whole_at_end:
-            return True
-        start = normalized_text.find(normalized_term, start + 1)
+    is_spaced_at_start = _check_is_spaced_script_character(normalized_term[0])
+    is_spaced_at_end = _check_is_spaced_script_character(normalized_term[-1])
+    for form in _list_term_forms(normalized_term):
+        start = normalized_text.find(form)
+        while start >= 0:
+            end = start + len(form)
+            is_whole_at_start = not (is_spaced_at_start and start > 0
+                                     and _check_is_spaced_script_character(normalized_text[start - 1]))
+            is_whole_at_end = not (is_spaced_at_end and end < len(normalized_text)
+                                   and _check_is_spaced_script_character(normalized_text[end]))
+            if is_whole_at_start and is_whole_at_end:
+                return True
+            start = normalized_text.find(form, start + 1)
     return False
 
 
@@ -113,7 +128,7 @@ def find_term_warnings(plan: Plan, episode_id: str, script: Script) -> list[str]
     beats = script.list_beats()
     warnings = []
     for term in episode.taught_terms:
-        if not any(_check_does_text_use_term(beat.narration_text, term) for beat in beats):
+        if normalize_term_text(term) and not any(_check_does_text_use_term(beat.narration_text, term) for beat in beats):
             warnings.append(f"taught term {term!r} never appears in the narration; teach it, or update the plan's "
                             "taught_terms if the episode calls it something else")
     for term in plan.audience.unfamiliar_terms:

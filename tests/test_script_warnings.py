@@ -47,3 +47,16 @@ def test_english_terms_match_whole_words_with_a_plural_ending() -> None:
     assert [warning.split(",")[0] for warning in find_term_warnings(
         plan, "ep01", build_script("One vector.", "Ions move.", "Two processes run."))] == [
         "beat beat_2: uses the unfamiliar term 'ion'", "beat beat_3: uses the unfamiliar term 'process'"]
+
+
+def test_english_terms_match_only_their_regular_plural() -> None:
+    plan = build_plan(["not", "rat"], [["probability", "class"], ["matrix"]])
+
+    assert find_term_warnings(plan, "ep01", build_script("Two probabilities.", "Three classes.",
+                                                         "The notes say rates rise.")) == []
+
+
+def test_a_blank_taught_term_is_not_a_warning() -> None:
+    plan = build_plan([], [["  "], ["matrix"]])
+
+    assert find_term_warnings(plan, "ep01", build_script("One vector.")) == []
