@@ -13,22 +13,19 @@ in [UPGRADING.md](UPGRADING.md).
   it was made with, so later rounds do not count.
 - `script validate` warns when the narration never says one of the episode's `taught_terms`, or says one of the
   audience's `unfamiliar_terms` that no episode up to this one teaches.
+- Each episode's `design.md` has a claim table: every factual claim the script makes beside the source passage it
+  rests on. A claim with no source is cut or hedged; one only an expert could settle is recorded as a gap.
 
 ### Changed
 
 - The script audience review prompt lists the words the viewer learned in earlier episodes and the unfamiliar words
   they do not know yet, and the reviewer names the beat that first explains each one (`unfamiliar_term_explanations`).
-
-### Changed
-
 - The shared teaching principles name the research behind them or are marked author practice, and when two pull in
   different directions the agent follows the one with research behind it.
 - An episode keeps one presenter's world, voice and spine objects throughout, and that presenter may still let the
   viewer guess, judge or watch something run before explaining it.
 - The question types reference notes that the conceptual change question type is the history of an idea, not the
   learning-science term for a viewer's own change of mind.
-- Each episode's `design.md` has a claim table: every factual claim the script makes beside the source passage it
-  rests on. A claim with no source is cut or hedged; one only an expert could settle is recorded as a gap.
 
 ## [1.3.0] - 2026-10-22
 
